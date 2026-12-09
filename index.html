@@ -265,7 +265,100 @@ document.querySelectorAll("nav button").forEach(btn=>{
  });
 });
 ["search","filter","sort","order"].forEach(id=>el(id).addEventListener(id==="search"?"input":"change",renderStocks));
+// HİSSE DETAY EKRANI
+const detailStyle=document.createElement("style");
+detailStyle.textContent=`
+.stock-row{cursor:pointer}
+.stock-row:hover{background:#243650}
+.detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.detail-cell{background:#102035;border:1px solid #30435d;border-radius:8px;padding:11px}
+.detail-cell small{display:block;color:#9aacc2;margin-bottom:6px}
+.detail-cell strong{font-size:15px}
+`;
+document.head.appendChild(detailStyle);
 
+const detailSection=document.createElement("section");
+detailSection.id="detail";
+detailSection.className="hidden";
+detailSection.innerHTML=`
+<div class="panel">
+<button class="btn" onclick="backToScanner()">← Hisse listesine dön</button>
+<h2 id="detailTitle" style="margin-top:15px"></h2>
+<p class="note" id="detailMeta"></p>
+<div class="detail-grid" id="detailGrid"></div>
+<p class="note" style="margin-top:14px">
+Bilanço, nakit akışı, temettü, adil değer, AKD ve takas verileri bu sürümde bağlı değildir. Bu alanlarda tahmin üretilmez.
+</p>
+<button class="btn" id="detailWatch" onclick="toggleDetailWatch()">☆ Takip listeme ekle</button>
+</div>`;
+document.querySelector("main").insertBefore(
+ detailSection,document.getElementById("watch")
+);
+
+function openStockDetail(sym){
+ const x=marketData.find(a=>getSymbol(a)===sym);
+ if(!x)return;
+
+ el("detailTitle").textContent=sym+" — "+(x.name||"");
+ el("detailMeta").textContent=
+ "Veri tarihi: "+(x.date||metadata.updated_at||"—")+
+ " | Kaynak: "+(x.source||metadata.source||"—");
+
+ const fields=[
+ ["Son fiyat",fmt(x.price)+" TL"],
+ ["Günlük değişim",fmt(x.change_pct)+"%"],
+ ["Önceki kapanış",fmt(x.previous_close)+" TL"],
+ ["İşlem hacmi",fmt(x.volume,0)],
+ ["Açılış",fmt(x.open)+" TL"],
+ ["En yüksek",fmt(x.high)+" TL"],
+ ["En düşük",fmt(x.low)+" TL"],
+ ["RSI (14)",fmt(x.rsi14)],
+ ["MACD",fmt(x.macd,4)],
+ ["SMA 20",fmt(x.sma20)],
+ ["SMA 50",fmt(x.sma50)],
+ ["SMA 200",fmt(x.sma200)]
+ ];
+
+ el("detailGrid").innerHTML=fields.map(a=>
+ `<div class="detail-cell"><small>${a[0]}</small><strong>${a[1]}</strong></div>`
+ ).join("");
+
+ el("detailWatch").dataset.symbol=sym;
+ updateDetailWatch();
+
+ document.querySelectorAll("main section").forEach(s=>s.classList.add("hidden"));
+ detailSection.classList.remove("hidden");
+ window.scrollTo(0,0);
+}
+
+function backToScanner(){
+ document.querySelectorAll("main section").forEach(s=>s.classList.add("hidden"));
+ el("scanner").classList.remove("hidden");
+ document.querySelectorAll("nav button").forEach(b=>
+ b.classList.toggle("active",b.dataset.tab==="scanner")
+ );
+}
+
+function toggleDetailWatch(){
+ const sym=el("detailWatch").dataset.symbol;
+ if(sym)toggleWatch(sym);
+ updateDetailWatch();
+}
+
+function updateDetailWatch(){
+ const sym=el("detailWatch").dataset.symbol;
+ el("detailWatch").textContent=
+ watch.includes(sym)?"★ Takip listemden çıkar":"☆ Takip listeme ekle";
+}
+
+// Hisse satırına dokununca detay aç
+el("stocks").addEventListener("click",function(e){
+ if(e.target.closest("button"))return;
+ const row=e.target.closest("tr");
+ if(!row)return;
+ const symbol=row.querySelector("td b");
+ if(symbol)openStockDetail(symbol.textContent.trim());
+});
 loadData();
 </script>
 </body>
