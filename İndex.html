@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BIST ANALİZ MERKEZİ PRO</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0c1422;color:#edf2f7;font:15px Arial}
+header{background:#172a40;padding:20px}
+h1{font-size:22px;margin:0 0 7px}
+p{color:#aabbd0}
+main{padding:15px;max-width:1100px;margin:auto}
+nav{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0}
+button{background:#243c58;color:white;border:1px solid #49617e;padding:11px;border-radius:8px}
+button.active{background:#087c60}
+.panel{display:none}.panel.active{display:block}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.card{background:#172a40;padding:15px;border-radius:10px}
+.big{font-size:23px;font-weight:bold;margin-top:8px}
+input{width:100%;padding:12px;background:#172a40;color:white;border:1px solid #49617e;border-radius:8px}
+.table{overflow:auto;margin-top:12px;background:#172a40;border-radius:9px}
+table{border-collapse:collapse;width:100%;min-width:650px}
+td,th{padding:11px;border-bottom:1px solid #34485f;text-align:right}
+td:first-child,th:first-child{text-align:left}
+.good{color:#52d6a4}.bad{color:#ff9292}
+.note{background:#1b3049;padding:13px;border-radius:9px;line-height:1.5}
+</style>
+</head>
+<body>
+<header>
+<h1>BIST ANALİZ MERKEZİ PRO</h1>
+<p>Temettü • Büyüme • Değerleme • Risk • Sermaye Koruma</p>
+</header>
+<main>
+<div class="note" id="status">
+Veri bağlantısı bekleniyor. Henüz canlı veri yok.
+</div>
+<nav>
+<button class="active" onclick="tab('genel',this)">Genel Bakış</button>
+<button onclick="tab('tarama',this)">Hisse Tarama</button>
+<button onclick="tab('kalite',this)">Kalite Analizi</button>
+<button onclick="tab('deger',this)">Adil Değer</button>
+<button onclick="tab('risk',this)">Risk Analizi</button>
+<button onclick="tab('veri',this)">Veri Merkezi</button>
+</nav>
+
+<section id="genel" class="panel active">
+<div class="cards">
+<div class="card">Taranan hisse<div class="big" id="adet">0</div></div>
+<div class="card">Pozitif hisse<div class="big" id="pozitif">0</div></div>
+<div class="card">Veri tarihi<div class="big" id="tarih">—</div></div>
+<div class="card">Veri türü<div class="big">Günlük</div></div>
+</div>
+<p class="note">Sistem eksik finansal verileri tahmin etmez. Gerçek bilanço ve fiyat verisi olmadan AL veya SAT kararı üretmez.</p>
+</section>
+
+<section id="tarama" class="panel">
+<input id="ara" placeholder="Hisse kodu ara..." oninput="goster()">
+<div class="table"><table>
+<thead><tr><th>Hisse</th><th>Fiyat</th><th>Değişim</th><th>Hacim</th><th>RSI</th><th>MACD</th></tr></thead>
+<tbody id="liste"></tbody>
+</table></div>
+</section>
+
+<section id="kalite" class="panel">
+<h3>Şirket Kalitesi</h3>
+<p>Bu bölümde özsermaye büyümesi, ROE, ROIC, net borç, faaliyet nakit akışı ve kâr kalitesi değerlendirilecektir.</p>
+<div class="note">Doğrulanmış finansal veri yüklenmeden kalite puanı oluşturulmaz.</div>
+</section>
+
+<section id="deger" class="panel">
+<h3>Adil Değer Analizi</h3>
+<p>F/K, PD/DD, FD/FAVÖK, nakit akışı ve büyüme verileriyle değerleme yapılacaktır.</p>
+<div class="note">Eksik veriden hedef fiyat üretilmez.</div>
+</section>
+
+<section id="risk" class="panel">
+<h3>Risk Analizi</h3>
+<p>Borçluluk, nakit akışı, özsermaye, kârlılık ve fiyat oynaklığı incelenecektir.</p>
+</section>
+
+<section id="veri" class="panel">
+<h3>Veri Merkezi</h3>
+<p id="bilgi">Henüz market.json veri dosyası bulunamadı.</p>
+<button onclick="yukle()">Veriyi Yenile</button>
+<p class="note">Ücretsiz kaynaklar gecikmeli olabilir. AKD, takas ve 20 kademe verisi bu sürümde bulunmaz.</p>
+</section>
+</main>
+
+<script>
+let hisseler=[];
+let meta={};
+
+function tab(id,btn){
+ document.querySelectorAll('.panel').forEach(x=>x.classList.remove('active'));
+ document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));
+ document.getElementById(id).classList.add('active');
+ btn.classList.add('active');
+}
+
+function sayi(v){
+ return Number.isFinite(Number(v))?
+ Number(v).toLocaleString('tr-TR',{maximumFractionDigits:2}):'—';
+}
+
+async function yukle(){
+ try{
+  const cevap=await fetch('./data/market.json?'+Date.now());
+  if(!cevap.ok)throw Error();
+  const veri=await cevap.json();
+  hisseler=veri.stocks||[];
+  meta=veri.meta||{};
+  document.getElementById('status').innerHTML=
+  'Veri yüklendi: '+hisseler.length+' hisse. Güncelleme: '+(meta.updated_at||'—');
+  document.getElementById('bilgi').textContent=
+  'Kaynak: '+(meta.source||'—')+' | Başarılı sembol: '+hisseler.length;
+  document.getElementById('tarih').textContent=meta.updated_at||'—';
+ }catch(e){
+  hisseler=[];
+  document.getElementById('status').textContent=
+  'Veri dosyası bulunamadı. Otomatik veri bağlantısı henüz kurulmadı.';
+  document.getElementById('bilgi').textContent='Veri bekleniyor.';
+ }
+ document.getElementById('adet').textContent=hisseler.length;
+ document.getElementById('pozitif').textContent=
+ hisseler.filter(x=>Number(x.change_pct)>0).length;
+ goster();
+}
+
+function goster(){
+ const arama=(document.getElementById('ara').value||'').toUpperCase();
+ const sec=hisseler.filter(x=>(x.symbol||'').includes(arama));
+ document.getElementById('liste').innerHTML=sec.map(x=>
+ `<tr>
+ <td>${x.symbol||''}</td>
+ <td>${sayi(x.price)}</td>
+ <td class="${x.change_pct>=0?'good':'bad'}">${sayi(x.change_pct)}%</td>
+ <td>${sayi(x.volume)}</td>
+ <td>${sayi(x.rsi14)}</td>
+ <td>${sayi(x.macd)}</td>
+ </tr>`).join('');
+}
+yukle();
+</script>
+</body>
+</html>
