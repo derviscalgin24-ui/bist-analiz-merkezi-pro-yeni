@@ -207,31 +207,46 @@ function renderStocks(){
  const f=el("filter").value;
  const s=el("sort").value;
  const order=el("order").value;
+
  let arr=marketData.filter(x=>{
   const symbol=getSymbol(x).toLocaleLowerCase("tr-TR");
   const name=String(x.name||"").toLocaleLowerCase("tr-TR");
+
   if(q&&!symbol.includes(q)&&!name.includes(q))return false;
+
   const change=Number(x.change_pct);
   const rsi=Number(x.rsi14);
+
   if(f==="up"&&!(change>0))return false;
   if(f==="down"&&!(change<0))return false;
   if(f==="oversold"&&!(isNum(x.rsi14)&&rsi<30))return false;
   if(f==="overbought"&&!(isNum(x.rsi14)&&rsi>70))return false;
   if(f==="above200"&&!(isNum(x.price)&&isNum(x.sma200)&&Number(x.price)>Number(x.sma200)))return false;
   if(f==="below200"&&!(isNum(x.price)&&isNum(x.sma200)&&Number(x.price)<Number(x.sma200)))return false;
+
   return true;
  });
+
  arr.sort((a,b)=>{
   let av=s==="symbol"?getSymbol(a):Number(a[s==="change"?"change_pct":s==="volume"?"volume":s==="price"?"price":"rsi14"]);
   let bv=s==="symbol"?getSymbol(b):Number(b[s==="change"?"change_pct":s==="volume"?"volume":s==="price"?"price":"rsi14"]);
-  let result=typeof av==="string"?av.localeCompare(bv):((Number.isFinite(av)?av:-Infinity)-(Number.isFinite(bv)?bv:-Infinity));
+
+  let result=typeof av==="string"
+   ?av.localeCompare(bv)
+   :((Number.isFinite(av)?av:-Infinity)-(Number.isFinite(bv)?bv:-Infinity));
+
   return order==="asc"?result:-result;
  });
+
  el("resultCount").textContent=arr.length+" hisse gösteriliyor.";
+
  el("stocks").innerHTML=arr.map(x=>{
-  const sym=getSymbol(x),change=Number(x.change_pct);
+  const sym=getSymbol(x);
+  const change=Number(x.change_pct);
   const tracked=watch.includes(sym);
-  return "<tr><td><b>"+sym+"</b><br><span class='muted'>"+String(x.name||"").slice(0,30)+"</span></td>"+
+
+  return "<tr>"+
+  "<td><button class='stock-link' onclick='openStockDetail("+JSON.stringify(sym)+")'>"+sym+"</button><br><span class='muted'>"+String(x.name||"").slice(0,30)+"</span></td>"+
   "<td>"+fmt(x.price)+"</td>"+
   "<td class='"+(change>0?"green":change<0?"red":"")+"'>"+fmt(x.change_pct)+"%</td>"+
   "<td>"+fmt(x.volume,0)+"</td>"+
@@ -240,9 +255,13 @@ function renderStocks(){
   "<td>"+fmt(x.sma20)+"</td>"+
   "<td>"+fmt(x.sma50)+"</td>"+
   "<td>"+fmt(x.sma200)+"</td>"+
-  "<td><button class='btn' onclick='toggleWatch(\""+sym+"\")'>"+(tracked?"★":"☆")+"</button></td></tr>";
+  "<td><button class='btn' onclick='toggleWatch("+JSON.stringify(sym)+")'>"+(tracked?"★":"☆")+"</button></td>"+
+  "</tr>";
  }).join("")||"<tr><td colspan='10'>Bu filtrede hisse bulunamadı.</td></tr>";
 }
+ 
+
+            
 
 function toggleWatch(sym){
  if(watch.includes(sym))watch=watch.filter(x=>x!==sym);
