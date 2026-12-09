@@ -1,1 +1,364 @@
 
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>BIST Analiz Merkezi PRO</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101827;color:#edf2f7;font-family:Arial,sans-serif}
+header{padding:18px;background:#192a40}
+h1{font-size:21px;color:#58d6a3;margin:0}
+header p{font-size:12px;color:#b5c2d2}
+nav{display:flex;overflow-x:auto;gap:6px;padding:10px;background:#192a40;position:sticky;top:0;z-index:5}
+button{padding:11px;border:0;border-radius:7px;background:#087e65;color:white;cursor:pointer}
+nav button{white-space:nowrap}
+nav button.active{background:#35a985}
+main{max-width:1000px;margin:auto;padding:12px}
+section{display:none}
+section.active{display:block}
+.card{background:#1b2b42;border:1px solid #34465f;border-radius:12px;padding:15px;margin:12px 0;overflow:auto}
+h2{font-size:18px;color:#58d6a3}
+h3{font-size:15px}
+input,select{width:100%;padding:12px;margin:7px 0;background:#101827;color:white;border:1px solid #53647a;border-radius:7px}
+label{font-size:13px;color:#b5c2d2}
+small,.muted{color:#b5c2d2}
+.notice{background:#493b20;color:#ffe1a5;padding:12px;border-radius:8px;font-size:13px}
+.good{color:#58d6a3}
+.bad{color:#ff8585}
+.warn{color:#ffd479}
+table{width:100%;border-collapse:collapse;font-size:12px;min-width:500px}
+td,th{padding:9px;border-bottom:1px solid #40536d;text-align:left}
+th{color:#58d6a3}
+.metric{font-size:25px;color:#58d6a3;font-weight:bold}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:9px}
+.stat{background:#101827;padding:12px;border-radius:8px}
+.btn2{background:#40536d;margin:3px}
+.full{width:100%;margin-top:8px}
+.pill{display:inline-block;padding:4px 8px;border-radius:5px;background:#34465f;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+<h1>BIST ANALİZ MERKEZİ PRO</h1>
+<p>Temettü • Büyüme • Değerleme • Risk • Sermaye Koruma</p>
+</header>
+
+<nav>
+<button class="active" onclick="tab('genel',this)">Genel Bakış</button>
+<button onclick="tab('tarama',this)">Hisse Tarama</button>
+<button onclick="tab('kalite',this)">Kalite Analizi</button>
+<button onclick="tab('deger',this)">Adil Değer</button>
+<button onclick="tab('risk',this)">Risk Analizi</button>
+<button onclick="tab('veri',this)">Veri Merkezi</button>
+</nav>
+
+<main>
+<section id="genel" class="active">
+<div class="notice">Veri sistemi: CSV. Canlı fiyat bağlantısı bulunmamaktadır. Eksik veriler tahmin edilmez.</div>
+<div class="card">
+<h2>Sistem Durumu</h2>
+<div class="grid">
+<div class="stat"><small>Yüklü hisse</small><div class="metric" id="adet">0</div></div>
+<div class="stat"><small>Takip edilen</small><div class="metric" id="takipAdet">0</div></div>
+<div class="stat"><small>Son veri tarihi</small><div id="tarih">Veri yok</div></div>
+</div>
+</div>
+<div class="card">
+<h2>Strateji</h2>
+<p>Temettü ve uzun vadeli büyüme ana omurga.</p>
+<p>Kaliteli ve iskontolu şirketleri araştırma.</p>
+<p>Fırsat al-sat işlemlerinde risk kontrolü.</p>
+<p class="good">Öncelik: Sermayeyi korumak.</p>
+</div>
+<div class="card">
+<h2>Analiz özeti</h2>
+<div id="ozet">Henüz veri yüklenmedi.</div>
+</div>
+</section>
+
+<section id="tarama">
+<div class="card">
+<h2>Hisse Tarama</h2>
+<input id="ara" placeholder="Hisse kodu veya şirket ara" oninput="tara()">
+<select id="sirala" onchange="tara()">
+<option value="score">Kalite puanına göre</option>
+<option value="price">Fiyata göre</option>
+<option value="roe">ROE oranına göre</option>
+<option value="pe">F/K oranına göre</option>
+</select>
+<select id="filtre" onchange="tara()">
+<option value="hepsi">Tüm hisseler</option>
+<option value="kaliteli">Kalite puanı 70 ve üzeri</option>
+<option value="ucuz">F/K 10 ve altı</option>
+<option value="nakit">Pozitif faaliyet nakdi</option>
+<option value="temettu">Temettü verimi pozitif</option>
+</select>
+<div id="liste">Henüz veri yüklenmedi.</div>
+</div>
+<div class="card">
+<h2>Takip Listem</h2>
+<div id="takip">Listeniz boş.</div>
+</div>
+</section>
+
+<section id="kalite">
+<div class="card">
+<h2>Finansal Kalite Analizi</h2>
+<p class="muted">Puanlama mevcut CSV verilerine göre yapılır. Eksik alanlar olumlu kabul edilmez.</p>
+<div id="kaliteSonuc">Analiz için veri yükleyin.</div>
+</div>
+</section>
+
+<section id="deger">
+<div class="card">
+<h2>Adil Değer Hesaplama</h2>
+<label>Hisse kodu</label>
+<input id="kod" placeholder="Örn. THYAO">
+<label>Mevcut fiyat (TL)</label>
+<input id="fiyat" type="number" step="any">
+<label>Tahmini adil değer (TL)</label>
+<input id="adil" type="number" step="any">
+<label>Güvenlik marjı (%)</label>
+<input id="marj" type="number" value="25">
+<button class="full" onclick="hesapla()">Hesapla</button>
+<div id="sonuc"></div>
+<p class="muted">Adil değer tahminini kullanıcı girer. Bu araç bağımsız değerleme raporu değildir.</p>
+</div>
+<div class="card">
+<h2>Yüklü hisseden hesaplama</h2>
+<label>Hisse seç</label>
+<select id="degerHisse" onchange="seciliHisse()">
+<option value="">Hisse seçin</option>
+</select>
+</div>
+</section>
+
+<section id="risk">
+<div class="card">
+<h2>Risk Analizi</h2>
+<div id="riskSonuc">Finansal veri yüklenmedi.</div>
+</div>
+</section>
+
+<section id="veri">
+<div class="card">
+<h2>Veri Merkezi</h2>
+<p>CSV dosyanızı seçerek hisse verilerini yükleyin.</p>
+<input type="file" id="dosya" accept=".csv,text/csv">
+<button class="full" onclick="yukle()">CSV Verilerini Yükle</button>
+<button class="full btn2" onclick="sablon()">CSV Şablonu İndir</button>
+<button class="full btn2" onclick="ornekIndir()">Örnek veri şablonu indir</button>
+<p id="mesaj"></p>
+</div>
+<div class="card">
+<h2>Gerekli CSV sütunları</h2>
+<p class="muted">symbol,name,price,pe,pb,ev_ebitda,roe,roa,roic,net_debt,operating_cash_flow,revenue_growth,profit_growth,equity_growth,eps,dividend_yield</p>
+<p class="muted">Oranları yüzde veya ondalık biçimde girerken bütün hisselerde aynı birimi kullanın. Borç ve nakit akışı tutarlarının para birimini ve raporlama dönemini tutarlı tutun.</p>
+</div>
+</section>
+</main>
+
+<script>
+let hisseler=[];
+let takip=[];
+try{takip=JSON.parse(localStorage.getItem("bistTakip")||"[]")}catch(e){takip=[]}
+try{hisseler=JSON.parse(localStorage.getItem("bistVeri")||"[]")}catch(e){hisseler=[]}
+
+function el(id){return document.getElementById(id)}
+function tab(id,b){
+document.querySelectorAll("main section").forEach(x=>x.classList.remove("active"));
+el(id).classList.add("active");
+document.querySelectorAll("nav button").forEach(x=>x.classList.remove("active"));
+b.classList.add("active");
+}
+function temiz(s){
+return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+function sayi(x){
+if(x===undefined||x===null||String(x).trim()==="")return null;
+let n=Number(String(x).trim().replace(/\s/g,"").replace(",","."));
+return Number.isFinite(n)?n:null;
+}
+function yuzde(x){
+let n=sayi(x);
+if(n===null)return null;
+return n;
+}
+function puan(x){
+let score=0,used=0;
+function ekle(val,points,condition){
+if(val===null)return;
+used++;
+if(condition(val))score+=points;
+}
+ekle(sayi(x.roe),20,v=>v>0);
+ekle(sayi(x.roic),20,v=>v>0);
+ekle(sayi(x.operating_cash_flow),20,v=>v>0);
+ekle(sayi(x.equity_growth),15,v=>v>0);
+ekle(sayi(x.profit_growth),15,v=>v>0);
+ekle(sayi(x.net_debt),10,v=>v<=0);
+return {score,used};
+}
+function riskSeviye(x){
+let debt=sayi(x.net_debt),cash=sayi(x.operating_cash_flow);
+let olumsuz=0,eksik=0;
+if(debt===null)eksik++;
+else if(debt>0)olumsuz++;
+if(cash===null)eksik++;
+else if(cash<=0)olumsuz++;
+let p=puan(x);
+if(olumsuz>=2)return "Yüksek";
+if(eksik>=2||olumsuz===1||p.used<4)return "Belirsiz";
+return "Ön değerlendirmede sınırlı";
+}
+function kaydet(){
+localStorage.setItem("bistVeri",JSON.stringify(hisseler));
+localStorage.setItem("bistTakip",JSON.stringify(takip));
+}
+function baslat(){
+el("adet").textContent=hisseler.length;
+el("takipAdet").textContent=takip.length;
+el("tarih").textContent=localStorage.getItem("bistTarih")||"Veri yok";
+tara();kalite();risk();ozet();degerSecenekleri();
+}
+function parseCSV(text){
+let rows=[],row=[],cell="",quoted=false;
+for(let i=0;i<text.length;i++){
+let c=text[i],next=text[i+1];
+if(c==='"'&&quoted&&next==='"'){cell+='"';i++}
+else if(c==='"'){quoted=!quoted}
+else if((c===","||c===";")&&!quoted){
+row.push(cell);cell="";
+if(c===";"&&i===0){} 
+}
+else if((c==="\n"||c==="\r")&&!quoted){
+if(c==="\r"&&next==="\n")i++;
+row.push(cell);cell="";
+if(row.some(v=>v.trim()!==""))rows.push(row);
+row=[];
+}
+else cell+=c;
+}
+row.push(cell);
+if(row.some(v=>v.trim()!==""))rows.push(row);
+if(!rows.length)return [];
+let header=rows.shift().map(v=>v.trim().toLowerCase());
+return rows.map(r=>{
+let o={};
+header.forEach((h,i)=>o[h]=(r[i]||"").trim());
+return o;
+}).filter(x=>x.symbol);
+}
+function yukle(){
+let f=el("dosya").files[0];
+if(!f){el("mesaj").textContent="Önce CSV dosyası seçin.";return}
+let reader=new FileReader();
+reader.onload=()=>{
+try{
+let text=String(reader.result).replace(/^\uFEFF/,"");
+let data=parseCSV(text);
+if(!data.length){el("mesaj").textContent="CSV içinde symbol sütunu veya geçerli hisse bulunamadı.";return}
+hisseler=data;
+localStorage.setItem("bistTarih",new Date().toLocaleString("tr-TR"));
+kaydet();baslat();
+el("mesaj").textContent=data.length+" hisse yüklendi. Veriler cihazınıza kaydedildi.";
+}catch(e){el("mesaj").textContent="Dosya okunamadı. CSV biçimini kontrol edin."}
+};
+reader.readAsText(f,"UTF-8");
+}
+function tara(){
+if(!el("liste"))return;
+let q=(el("ara").value||"").toLowerCase();
+let f=el("filtre").value;
+let arr=hisseler.filter(x=>(String(x.symbol)+" "+String(x.name||"")).toLowerCase().includes(q));
+arr=arr.filter(x=>{
+let p=puan(x).score;
+if(f==="kaliteli")return puan(x).used>=4&&p>=70;
+if(f==="ucuz")return sayi(x.pe)!==null&&sayi(x.pe)>0&&sayi(x.pe)<=10;
+if(f==="nakit")return sayi(x.operating_cash_flow)>0;
+if(f==="temettu")return sayi(x.dividend_yield)>0;
+return true;
+});
+let s=el("sirala").value;
+arr.sort((a,b)=>{
+let av=s==="score"?puan(a).score:sayi(a[s])??-Infinity;
+let bv=s==="score"?puan(b).score:sayi(b[s])??-Infinity;
+return bv-av;
+});
+el("liste").innerHTML=arr.length?`<table><tr><th>Hisse</th><th>Fiyat</th><th>Kalite</th><th>F/K</th><th>İşlem</th></tr>`+
+arr.map(x=>`<tr><td><b>${temiz(x.symbol)}</b><br><small>${temiz(x.name||"")}</small></td><td>${sayi(x.price)??"Eksik"}</td><td>${puan(x).score}/100</td><td>${sayi(x.pe)??"Eksik"}</td><td><button onclick="ekle('${temiz(x.symbol)}')">Takip</button> <button class="btn2" onclick="incele('${temiz(x.symbol)}')">İncele</button></td></tr>`).join("")+"</table>":"Eşleşen hisse bulunamadı.";
+el("takip").innerHTML=takip.length?takip.map(s=>`<p>${temiz(s)} <button class="btn2" onclick="cikar('${temiz(s)}')">Çıkar</button></p>`).join(""):"Listeniz boş.";
+}
+function ekle(s){
+if(!takip.includes(s))takip.push(s);
+kaydet();baslat();
+}
+function cikar(s){
+takip=takip.filter(x=>x!==s);kaydet();baslat();
+}
+function incele(s){
+let x=hisseler.find(h=>h.symbol===s);
+if(!x)return;
+el("kod").value=x.symbol;
+el("fiyat").value=x.price||"";
+el("degerHisse").value=s;
+tab("deger",document.querySelectorAll("nav button")[3]);
+el("sonuc").innerHTML=`<p>${temiz(s)} için veriler yüklendi. Adil değer tahminini girin.</p>`;
+}
+function kalite(){
+if(!hisseler.length){el("kaliteSonuc").textContent="Analiz için veri yükleyin.";return}
+el("kaliteSonuc").innerHTML="<table><tr><th>Hisse</th><th>Puan</th><th>Veri kapsamı</th><th>Durum</th></tr>"+
+hisseler.map(x=>{
+let p=puan(x);
+let durum=p.used<4?"Yetersiz veri":p.score>=70?"Olumlu ön inceleme":p.score>=45?"Orta":"Zayıf";
+return `<tr><td>${temiz(x.symbol)}</td><td>${p.score}/100</td><td>${p.used}/6</td><td>${durum}</td></tr>`;
+}).join("")+"</table>";
+}
+function risk(){
+if(!hisseler.length){el("riskSonuc").textContent="Finansal veri yüklenmedi.";return}
+el("riskSonuc").innerHTML="<table><tr><th>Hisse</th><th>Net borç</th><th>Faaliyet nakdi</th><th>Risk ön incelemesi</th></tr>"+
+hisseler.map(x=>`<tr><td>${temiz(x.symbol)}</td><td>${sayi(x.net_debt)??"Eksik"}</td><td>${sayi(x.operating_cash_flow)??"Eksik"}</td><td>${riskSeviye(x)}</td></tr>`).join("")+"</table><p class='muted'>Bu sınıflandırma sınırlı CSV alanlarına dayanır; vade, faiz, sektör ve nakit yeterliliği incelenmeden kesin risk kararı verilemez.</p>";
+}
+function ozet(){
+if(!hisseler.length){el("ozet").textContent="Henüz veri yüklenmedi.";return}
+let yeterli=hisseler.filter(x=>puan(x).used>=4);
+let kaliteli=yeterli.filter(x=>puan(x).score>=70);
+el("ozet").innerHTML=`<p>Toplam kayıt: <b>${hisseler.length}</b></p><p>En az 4 kalite alanı bulunan: <b>${yeterli.length}</b></p><p>70 ve üzeri kalite puanı: <b>${kaliteli.length}</b></p><p class="muted">Puan, yatırım kararı veya alım sinyali değildir.</p>`;
+}
+function hesapla(){
+let f=sayi(el("fiyat").value),a=sayi(el("adil").value),m=sayi(el("marj").value);
+if(f===null||a===null||f<=0||a<=0||m===null||m<0||m>=100){
+el("sonuc").textContent="Geçerli fiyat, adil değer ve marj girin.";return;
+}
+let isk=(a-f)/a*100,al=a*(1-m/100);
+el("sonuc").innerHTML=`<h3>Adil değer: ${a.toFixed(2)} TL</h3><p>Mevcut fiyat: ${f.toFixed(2)} TL</p><p>Adil değere göre iskonto: <b class="${isk>0?'good':'bad'}">%${isk.toFixed(2)}</b></p><p>Güvenlik marjlı fiyat: <b>${al.toFixed(2)} TL</b></p><p>${f<=al?"Girilen varsayımlara göre güvenlik marjı karşılanıyor.":"Girilen varsayımlara göre güvenlik marjı karşılanmıyor."}</p>`;
+}
+function degerSecenekleri(){
+el("degerHisse").innerHTML='<option value="">Hisse seçin</option>'+hisseler.map(x=>`<option value="${temiz(x.symbol)}">${temiz(x.symbol)}</option>`).join("");
+}
+function seciliHisse(){
+let x=hisseler.find(h=>h.symbol===el("degerHisse").value);
+if(!x)return;
+el("kod").value=x.symbol;el("fiyat").value=x.price||"";
+}
+function indir(dosya,icerik,tur){
+let blob=new Blob([icerik],{type:tur});
+let url=URL.createObjectURL(blob),a=document.createElement("a");
+a.href=url;a.download=dosya;a.click();URL.revokeObjectURL(url);
+}
+function sablon(){
+let baslik="symbol,name,price,pe,pb,ev_ebitda,roe,roa,roic,net_debt,operating_cash_flow,revenue_growth,profit_growth,equity_growth,eps,dividend_yield";
+indir("bist_veri_sablonu.csv","\uFEFF"+baslik+"\n","text/csv;charset=utf-8");
+}
+function ornekIndir(){
+let csv="symbol,name,price,pe,pb,ev_ebitda,roe,roa,roic,net_debt,operating_cash_flow,revenue_growth,profit_growth,equity_growth,eps,dividend_yield\n"+"ORNEK,Örnek şirket,100,12,2,7,18,9,14,500000,250000,15,20,12,8,3\n";
+indir("ornek_veri.csv","\uFEFF"+csv,"text/csv;charset=utf-8");
+}
+baslat();
+</script>
+</body>
+</html>
+
