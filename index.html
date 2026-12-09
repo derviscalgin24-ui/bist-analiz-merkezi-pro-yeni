@@ -1,363 +1,272 @@
 
+
 <!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101827">
-<title>BIST Analiz Merkezi PRO</title>
+<title>BIST ANALİZ MERKEZİ PRO</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#101827;color:#edf2f7;font-family:Arial,sans-serif}
-header{padding:18px;background:#192a40}
-h1{font-size:21px;color:#58d6a3;margin:0}
-header p{font-size:12px;color:#b5c2d2}
-nav{display:flex;overflow-x:auto;gap:6px;padding:10px;background:#192a40;position:sticky;top:0;z-index:5}
-button{padding:11px;border:0;border-radius:7px;background:#087e65;color:white;cursor:pointer}
-nav button{white-space:nowrap}
-nav button.active{background:#35a985}
-main{max-width:1000px;margin:auto;padding:12px}
-section{display:none}
-section.active{display:block}
-.card{background:#1b2b42;border:1px solid #34465f;border-radius:12px;padding:15px;margin:12px 0;overflow:auto}
-h2{font-size:18px;color:#58d6a3}
-h3{font-size:15px}
-input,select{width:100%;padding:12px;margin:7px 0;background:#101827;color:white;border:1px solid #53647a;border-radius:7px}
-label{font-size:13px;color:#b5c2d2}
-small,.muted{color:#b5c2d2}
-.notice{background:#493b20;color:#ffe1a5;padding:12px;border-radius:8px;font-size:13px}
-.good{color:#58d6a3}
-.bad{color:#ff8585}
-.warn{color:#ffd479}
-table{width:100%;border-collapse:collapse;font-size:12px;min-width:500px}
-td,th{padding:9px;border-bottom:1px solid #40536d;text-align:left}
-th{color:#58d6a3}
-.metric{font-size:25px;color:#58d6a3;font-weight:bold}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:9px}
-.stat{background:#101827;padding:12px;border-radius:8px}
-.btn2{background:#40536d;margin:3px}
-.full{width:100%;margin-top:8px}
-.pill{display:inline-block;padding:4px 8px;border-radius:5px;background:#34465f;font-size:12px}
+body{margin:0;background:#0d1422;color:#edf2f7;font-family:Arial,sans-serif}
+header{background:#17263b;padding:18px 15px;border-bottom:1px solid #30435d}
+h1{font-size:21px;margin:0 0 7px}
+.sub{font-size:12px;color:#a9bbd1}
+main{padding:14px;max-width:1200px;margin:auto}
+.status{background:#17263b;border:1px solid #30435d;border-radius:10px;padding:12px;margin-bottom:14px;font-size:13px;line-height:1.6}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin-bottom:14px}
+.stat{background:#17263b;border:1px solid #30435d;border-radius:10px;padding:13px}
+.stat small{display:block;color:#a9bbd1;margin-bottom:7px}
+.stat strong{font-size:22px}
+nav{display:flex;gap:7px;overflow:auto;margin:12px 0}
+nav button,.btn{background:#243650;color:#eaf2ff;border:1px solid #3b5271;padding:10px 13px;border-radius:8px;white-space:nowrap}
+nav button.active{background:#176b58;border-color:#28a989}
+.panel{background:#17263b;border:1px solid #30435d;border-radius:10px;padding:13px;margin-bottom:13px}
+h2{font-size:17px;margin:4px 0 12px}
+input,select{background:#0d192a;color:#fff;border:1px solid #405571;border-radius:8px;padding:11px;width:100%;margin:5px 0}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+table{border-collapse:collapse;width:100%;font-size:12px;min-width:760px}
+th,td{padding:10px 8px;border-bottom:1px solid #30435d;text-align:right;white-space:nowrap}
+th{color:#a9bbd1;background:#1d3049;position:sticky;top:0}
+th:first-child,td:first-child{text-align:left}
+.tablewrap{overflow:auto;max-height:65vh}
+.green{color:#42d6a0}.red{color:#ff7777}.muted{color:#9aacc2}
+.tag{padding:4px 7px;border-radius:5px;background:#263b55;font-size:11px}
+.hidden{display:none}
+button{cursor:pointer}
+button:disabled{opacity:.5}
+.note{font-size:12px;color:#a9bbd1;line-height:1.6}
+.item{padding:11px 0;border-bottom:1px solid #30435d}
+footer{color:#8296b0;text-align:center;font-size:11px;padding:20px}
+@media(min-width:700px){.stats{grid-template-columns:repeat(4,1fr)}.filters{grid-template-columns:repeat(4,1fr)}}
 </style>
 </head>
 <body>
 <header>
 <h1>BIST ANALİZ MERKEZİ PRO</h1>
-<p>Temettü • Büyüme • Değerleme • Risk • Sermaye Koruma</p>
+<div class="sub">Temettü • Büyüme • Değerleme • Teknik Analiz • Risk</div>
 </header>
+<main>
+<div class="status" id="status">Veri bağlantısı kontrol ediliyor...</div>
+
+<div class="stats">
+<div class="stat"><small>Verisi alınan hisse</small><strong id="count">—</strong></div>
+<div class="stat"><small>Yükselen</small><strong class="green" id="up">—</strong></div>
+<div class="stat"><small>Düşen</small><strong class="red" id="down">—</strong></div>
+<div class="stat"><small>Son veri tarihi</small><strong id="date" style="font-size:14px">—</strong></div>
+</div>
 
 <nav>
-<button class="active" onclick="tab('genel',this)">Genel Bakış</button>
-<button onclick="tab('tarama',this)">Hisse Tarama</button>
-<button onclick="tab('kalite',this)">Kalite Analizi</button>
-<button onclick="tab('deger',this)">Adil Değer</button>
-<button onclick="tab('risk',this)">Risk Analizi</button>
-<button onclick="tab('veri',this)">Veri Merkezi</button>
+<button class="active" data-tab="overview">Genel Bakış</button>
+<button data-tab="scanner">Hisse Tarama</button>
+<button data-tab="watch">Takip Listem</button>
+<button data-tab="data">Veri Merkezi</button>
 </nav>
 
-<main>
-<section id="genel" class="active">
-<div class="notice">Veri sistemi: CSV. Canlı fiyat bağlantısı bulunmamaktadır. Eksik veriler tahmin edilmez.</div>
-<div class="card">
-<h2>Sistem Durumu</h2>
-<div class="grid">
-<div class="stat"><small>Yüklü hisse</small><div class="metric" id="adet">0</div></div>
-<div class="stat"><small>Takip edilen</small><div class="metric" id="takipAdet">0</div></div>
-<div class="stat"><small>Son veri tarihi</small><div id="tarih">Veri yok</div></div>
+<section id="overview">
+<div class="panel">
+<h2>Veri sistemi</h2>
+<p class="note">Uygulama, GitHub üzerindeki otomatik veri dosyasını okur. Fiyat verileri Yahoo Finance kaynaklıdır ve gecikmeli olabilir. Canlı borsa fiyatı değildir.</p>
+<p class="note" id="sourceInfo">Kaynak bilgisi bekleniyor.</p>
+<button class="btn" onclick="loadData()">Verileri Yenile</button>
 </div>
+<div class="panel">
+<h2>Günlük en çok yükselenler</h2>
+<div id="topUp" class="note">Veriler bekleniyor.</div>
 </div>
-<div class="card">
-<h2>Strateji</h2>
-<p>Temettü ve uzun vadeli büyüme ana omurga.</p>
-<p>Kaliteli ve iskontolu şirketleri araştırma.</p>
-<p>Fırsat al-sat işlemlerinde risk kontrolü.</p>
-<p class="good">Öncelik: Sermayeyi korumak.</p>
-</div>
-<div class="card">
-<h2>Analiz özeti</h2>
-<div id="ozet">Henüz veri yüklenmedi.</div>
+<div class="panel">
+<h2>Günlük en çok düşenler</h2>
+<div id="topDown" class="note">Veriler bekleniyor.</div>
 </div>
 </section>
 
-<section id="tarama">
-<div class="card">
-<h2>Hisse Tarama</h2>
-<input id="ara" placeholder="Hisse kodu veya şirket ara" oninput="tara()">
-<select id="sirala" onchange="tara()">
-<option value="score">Kalite puanına göre</option>
-<option value="price">Fiyata göre</option>
-<option value="roe">ROE oranına göre</option>
-<option value="pe">F/K oranına göre</option>
+<section id="scanner" class="hidden">
+<div class="panel">
+<h2>Akıllı Hisse Tarama</h2>
+<input id="search" placeholder="Hisse kodu veya şirket adı ara...">
+<div class="filters">
+<select id="filter">
+<option value="all">Tüm hisseler</option>
+<option value="up">Yükselenler</option>
+<option value="down">Düşenler</option>
+<option value="oversold">RSI 30 altı</option>
+<option value="overbought">RSI 70 üstü</option>
+<option value="above200">200 günlük ortalama üstü</option>
+<option value="below200">200 günlük ortalama altı</option>
 </select>
-<select id="filtre" onchange="tara()">
-<option value="hepsi">Tüm hisseler</option>
-<option value="kaliteli">Kalite puanı 70 ve üzeri</option>
-<option value="ucuz">F/K 10 ve altı</option>
-<option value="nakit">Pozitif faaliyet nakdi</option>
-<option value="temettu">Temettü verimi pozitif</option>
+<select id="sort">
+<option value="change">Günlük değişim</option>
+<option value="volume">İşlem hacmi</option>
+<option value="price">Fiyat</option>
+<option value="rsi">RSI</option>
+<option value="symbol">Hisse kodu</option>
 </select>
-<div id="liste">Henüz veri yüklenmedi.</div>
+<select id="order">
+<option value="desc">Büyükten küçüğe</option>
+<option value="asc">Küçükten büyüğe</option>
+</select>
 </div>
-<div class="card">
+<p class="note" id="resultCount">Hisse verileri yükleniyor.</p>
+</div>
+<div class="panel tablewrap">
+<table>
+<thead><tr>
+<th>Hisse</th><th>Fiyat</th><th>Değişim %</th><th>Hacim</th><th>RSI</th><th>MACD</th><th>SMA 20</th><th>SMA 50</th><th>SMA 200</th><th>Takip</th>
+</tr></thead>
+<tbody id="stocks"><tr><td colspan="10">Veriler yükleniyor...</td></tr></tbody>
+</table>
+</div>
+</section>
+
+<section id="watch" class="hidden">
+<div class="panel">
 <h2>Takip Listem</h2>
-<div id="takip">Listeniz boş.</div>
+<p class="note">Tarama ekranındaki Takip düğmesiyle hisseleri bu listeye ekleyebilirsin.</p>
+<div id="watchList">Henüz takip edilen hisse yok.</div>
 </div>
 </section>
 
-<section id="kalite">
-<div class="card">
-<h2>Finansal Kalite Analizi</h2>
-<p class="muted">Puanlama mevcut CSV verilerine göre yapılır. Eksik alanlar olumlu kabul edilmez.</p>
-<div id="kaliteSonuc">Analiz için veri yükleyin.</div>
-</div>
-</section>
-
-<section id="deger">
-<div class="card">
-<h2>Adil Değer Hesaplama</h2>
-<label>Hisse kodu</label>
-<input id="kod" placeholder="Örn. THYAO">
-<label>Mevcut fiyat (TL)</label>
-<input id="fiyat" type="number" step="any">
-<label>Tahmini adil değer (TL)</label>
-<input id="adil" type="number" step="any">
-<label>Güvenlik marjı (%)</label>
-<input id="marj" type="number" value="25">
-<button class="full" onclick="hesapla()">Hesapla</button>
-<div id="sonuc"></div>
-<p class="muted">Adil değer tahminini kullanıcı girer. Bu araç bağımsız değerleme raporu değildir.</p>
-</div>
-<div class="card">
-<h2>Yüklü hisseden hesaplama</h2>
-<label>Hisse seç</label>
-<select id="degerHisse" onchange="seciliHisse()">
-<option value="">Hisse seçin</option>
-</select>
-</div>
-</section>
-
-<section id="risk">
-<div class="card">
-<h2>Risk Analizi</h2>
-<div id="riskSonuc">Finansal veri yüklenmedi.</div>
-</div>
-</section>
-
-<section id="veri">
-<div class="card">
+<section id="data" class="hidden">
+<div class="panel">
 <h2>Veri Merkezi</h2>
-<p>CSV dosyanızı seçerek hisse verilerini yükleyin.</p>
-<input type="file" id="dosya" accept=".csv,text/csv">
-<button class="full" onclick="yukle()">CSV Verilerini Yükle</button>
-<button class="full btn2" onclick="sablon()">CSV Şablonu İndir</button>
-<button class="full btn2" onclick="ornekIndir()">Örnek veri şablonu indir</button>
-<p id="mesaj"></p>
+<div id="dataDetails" class="note">Veri bilgileri bekleniyor.</div>
+<button class="btn" onclick="loadData()">Verileri Yenile</button>
 </div>
-<div class="card">
-<h2>Gerekli CSV sütunları</h2>
-<p class="muted">symbol,name,price,pe,pb,ev_ebitda,roe,roa,roic,net_debt,operating_cash_flow,revenue_growth,profit_growth,equity_growth,eps,dividend_yield</p>
-<p class="muted">Oranları yüzde veya ondalık biçimde girerken bütün hisselerde aynı birimi kullanın. Borç ve nakit akışı tutarlarının para birimini ve raporlama dönemini tutarlı tutun.</p>
+<div class="panel">
+<h2>Veri kapsamı ve sınırlar</h2>
+<p class="note">Mevcut otomatik veri motoru KAP şirket evrenini ve Yahoo Finance fiyat geçmişini kullanır. KAP listesindeki her şirketin BIST hissesi olduğu doğrulanmış değildir. Fiyatı alınamayan kayıtlar taramada gösterilmez.</p>
+<p class="note">Bilanço, gelir tablosu, nakit akışı, temettü geçmişi, adil değer, AKD, takas ve 20 kademe verileri bu sürümde otomatik bağlı değildir. Bu alanlarda tahmin üretilmez.</p>
 </div>
 </section>
+
+<footer>BIST ANALİZ MERKEZİ PRO • Veri kaynakları ve tarihleri esas alınır.</footer>
 </main>
 
 <script>
-let hisseler=[];
-let takip=[];
-try{takip=JSON.parse(localStorage.getItem("bistTakip")||"[]")}catch(e){takip=[]}
-try{hisseler=JSON.parse(localStorage.getItem("bistVeri")||"[]")}catch(e){hisseler=[]}
+let marketData=[];
+let metadata={};
+let watch=JSON.parse(localStorage.getItem("bist_watch")||"[]");
 
-function el(id){return document.getElementById(id)}
-function tab(id,b){
-document.querySelectorAll("main section").forEach(x=>x.classList.remove("active"));
-el(id).classList.add("active");
-document.querySelectorAll("nav button").forEach(x=>x.classList.remove("active"));
-b.classList.add("active");
-}
-function temiz(s){
-return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-}
-function sayi(x){
-if(x===undefined||x===null||String(x).trim()==="")return null;
-let n=Number(String(x).trim().replace(/\s/g,"").replace(",","."));
-return Number.isFinite(n)?n:null;
-}
-function yuzde(x){
-let n=sayi(x);
-if(n===null)return null;
-return n;
-}
-function puan(x){
-let score=0,used=0;
-function ekle(val,points,condition){
-if(val===null)return;
-used++;
-if(condition(val))score+=points;
-}
-ekle(sayi(x.roe),20,v=>v>0);
-ekle(sayi(x.roic),20,v=>v>0);
-ekle(sayi(x.operating_cash_flow),20,v=>v>0);
-ekle(sayi(x.equity_growth),15,v=>v>0);
-ekle(sayi(x.profit_growth),15,v=>v>0);
-ekle(sayi(x.net_debt),10,v=>v<=0);
-return {score,used};
-}
-function riskSeviye(x){
-let debt=sayi(x.net_debt),cash=sayi(x.operating_cash_flow);
-let olumsuz=0,eksik=0;
-if(debt===null)eksik++;
-else if(debt>0)olumsuz++;
-if(cash===null)eksik++;
-else if(cash<=0)olumsuz++;
-let p=puan(x);
-if(olumsuz>=2)return "Yüksek";
-if(eksik>=2||olumsuz===1||p.used<4)return "Belirsiz";
-return "Ön değerlendirmede sınırlı";
-}
-function kaydet(){
-localStorage.setItem("bistVeri",JSON.stringify(hisseler));
-localStorage.setItem("bistTakip",JSON.stringify(takip));
-}
-function baslat(){
-el("adet").textContent=hisseler.length;
-el("takipAdet").textContent=takip.length;
-el("tarih").textContent=localStorage.getItem("bistTarih")||"Veri yok";
-tara();kalite();risk();ozet();degerSecenekleri();
-}
-function parseCSV(text){
-let rows=[],row=[],cell="",quoted=false;
-for(let i=0;i<text.length;i++){
-let c=text[i],next=text[i+1];
-if(c==='"'&&quoted&&next==='"'){cell+='"';i++}
-else if(c==='"'){quoted=!quoted}
-else if((c===","||c===";")&&!quoted){
-row.push(cell);cell="";
-if(c===";"&&i===0){} 
-}
-else if((c==="\n"||c==="\r")&&!quoted){
-if(c==="\r"&&next==="\n")i++;
-row.push(cell);cell="";
-if(row.some(v=>v.trim()!==""))rows.push(row);
-row=[];
-}
-else cell+=c;
-}
-row.push(cell);
-if(row.some(v=>v.trim()!==""))rows.push(row);
-if(!rows.length)return [];
-let header=rows.shift().map(v=>v.trim().toLowerCase());
-return rows.map(r=>{
-let o={};
-header.forEach((h,i)=>o[h]=(r[i]||"").trim());
-return o;
-}).filter(x=>x.symbol);
-}
-function yukle(){
-let f=el("dosya").files[0];
-if(!f){el("mesaj").textContent="Önce CSV dosyası seçin.";return}
-let reader=new FileReader();
-reader.onload=()=>{
-try{
-let text=String(reader.result).replace(/^\uFEFF/,"");
-let data=parseCSV(text);
-if(!data.length){el("mesaj").textContent="CSV içinde symbol sütunu veya geçerli hisse bulunamadı.";return}
-hisseler=data;
-localStorage.setItem("bistTarih",new Date().toLocaleString("tr-TR"));
-kaydet();baslat();
-el("mesaj").textContent=data.length+" hisse yüklendi. Veriler cihazınıza kaydedildi.";
-}catch(e){el("mesaj").textContent="Dosya okunamadı. CSV biçimini kontrol edin."}
+const fmt=(v,d=2)=>{
+ if(v===null||v===undefined||v==="")return "—";
+ let n=Number(v);
+ return Number.isFinite(n)?n.toLocaleString("tr-TR",{maximumFractionDigits:d}):"—";
 };
-reader.readAsText(f,"UTF-8");
+const el=id=>document.getElementById(id);
+
+function dateText(v){
+ if(!v)return "—";
+ let d=new Date(v);
+ return isNaN(d)?"—":d.toLocaleString("tr-TR");
 }
-function tara(){
-if(!el("liste"))return;
-let q=(el("ara").value||"").toLowerCase();
-let f=el("filtre").value;
-let arr=hisseler.filter(x=>(String(x.symbol)+" "+String(x.name||"")).toLowerCase().includes(q));
-arr=arr.filter(x=>{
-let p=puan(x).score;
-if(f==="kaliteli")return puan(x).used>=4&&p>=70;
-if(f==="ucuz")return sayi(x.pe)!==null&&sayi(x.pe)>0&&sayi(x.pe)<=10;
-if(f==="nakit")return sayi(x.operating_cash_flow)>0;
-if(f==="temettu")return sayi(x.dividend_yield)>0;
-return true;
+function getSymbol(x){return String(x.symbol||"").replace(".IS","");}
+function isNum(v){return v!==null&&v!==undefined&&v!==""&&Number.isFinite(Number(v));}
+
+async function loadData(){
+ el("status").textContent="Veri dosyası yükleniyor...";
+ try{
+  const response=await fetch("./data/market.json?refresh="+Date.now(),{cache:"no-store"});
+  if(!response.ok)throw new Error("Veri dosyası okunamadı. HTTP "+response.status);
+  const json=await response.json();
+  if(!Array.isArray(json.data))throw new Error("Veri dosyasının formatı beklenen yapıda değil.");
+  metadata=json;
+  marketData=json.data.filter(x=>x&&x.symbol&&isNum(x.price));
+  updateScreen();
+ }catch(err){
+  el("status").innerHTML="<span class='red'>Veri bağlantı hatası:</span> "+err.message+"<br>GitHub deposunda data/market.json dosyasının bulunduğunu kontrol et.";
+  el("stocks").innerHTML="<tr><td colspan='10'>Veri yüklenemedi.</td></tr>";
+ }
+}
+
+function updateScreen(){
+ const up=marketData.filter(x=>Number(x.change_pct)>0).length;
+ const down=marketData.filter(x=>Number(x.change_pct)<0).length;
+ el("count").textContent=marketData.length;
+ el("up").textContent=up;
+ el("down").textContent=down;
+ el("date").textContent=dateText(metadata.updated_at);
+ el("status").innerHTML="<span class='green'>Veri bağlantısı başarılı.</span><br>Kaynak: "+(metadata.source||"Belirtilmemiş")+"<br>Fiyatlar gecikmeli olabilir; canlı veri değildir.";
+ el("sourceInfo").textContent="Son güncelleme: "+dateText(metadata.updated_at)+" | KAP evren kayıtları: "+(metadata.universe_count??"—")+" | Fiyatı alınan: "+(metadata.success_count??marketData.length)+" | Hata: "+(metadata.error_count??"—");
+ el("dataDetails").innerHTML="Kaynak: "+(metadata.source||"—")+"<br>Güncelleme: "+dateText(metadata.updated_at)+"<br>KAP evren kayıt sayısı: "+(metadata.universe_count??"—")+"<br>Başarılı fiyat kaydı: "+(metadata.success_count??marketData.length)+"<br>Hatalı kayıt: "+(metadata.error_count??"—")+"<br>Uygulamada gösterilen fiyatlı kayıt: "+marketData.length;
+ renderLeaders();
+ renderStocks();
+ renderWatch();
+}
+
+function renderLeaders(){
+ const sorted=[...marketData].filter(x=>isNum(x.change_pct)).sort((a,b)=>Number(b.change_pct)-Number(a.change_pct));
+ const make=x=>"<div class='item'><b>"+getSymbol(x)+"</b> — "+fmt(x.price)+" TL <span class='green'>+"+fmt(x.change_pct)+"%</span></div>";
+ el("topUp").innerHTML=sorted.slice(0,5).map(make).join("")||"Kayıt yok.";
+ const losers=sorted.slice().reverse();
+ el("topDown").innerHTML=losers.slice(0,5).map(x=>"<div class='item'><b>"+getSymbol(x)+"</b> — "+fmt(x.price)+" TL <span class='red'>"+fmt(x.change_pct)+"%</span></div>").join("")||"Kayıt yok.";
+}
+
+function renderStocks(){
+ const q=el("search").value.trim().toLocaleLowerCase("tr-TR");
+ const f=el("filter").value;
+ const s=el("sort").value;
+ const order=el("order").value;
+ let arr=marketData.filter(x=>{
+  const symbol=getSymbol(x).toLocaleLowerCase("tr-TR");
+  const name=String(x.name||"").toLocaleLowerCase("tr-TR");
+  if(q&&!symbol.includes(q)&&!name.includes(q))return false;
+  const change=Number(x.change_pct);
+  const rsi=Number(x.rsi14);
+  if(f==="up"&&!(change>0))return false;
+  if(f==="down"&&!(change<0))return false;
+  if(f==="oversold"&&!(isNum(x.rsi14)&&rsi<30))return false;
+  if(f==="overbought"&&!(isNum(x.rsi14)&&rsi>70))return false;
+  if(f==="above200"&&!(isNum(x.price)&&isNum(x.sma200)&&Number(x.price)>Number(x.sma200)))return false;
+  if(f==="below200"&&!(isNum(x.price)&&isNum(x.sma200)&&Number(x.price)<Number(x.sma200)))return false;
+  return true;
+ });
+ arr.sort((a,b)=>{
+  let av=s==="symbol"?getSymbol(a):Number(a[s==="change"?"change_pct":s==="volume"?"volume":s==="price"?"price":"rsi14"]);
+  let bv=s==="symbol"?getSymbol(b):Number(b[s==="change"?"change_pct":s==="volume"?"volume":s==="price"?"price":"rsi14"]);
+  let result=typeof av==="string"?av.localeCompare(bv):((Number.isFinite(av)?av:-Infinity)-(Number.isFinite(bv)?bv:-Infinity));
+  return order==="asc"?result:-result;
+ });
+ el("resultCount").textContent=arr.length+" hisse gösteriliyor.";
+ el("stocks").innerHTML=arr.map(x=>{
+  const sym=getSymbol(x),change=Number(x.change_pct);
+  const tracked=watch.includes(sym);
+  return "<tr><td><b>"+sym+"</b><br><span class='muted'>"+String(x.name||"").slice(0,30)+"</span></td>"+
+  "<td>"+fmt(x.price)+"</td>"+
+  "<td class='"+(change>0?"green":change<0?"red":"")+"'>"+fmt(x.change_pct)+"%</td>"+
+  "<td>"+fmt(x.volume,0)+"</td>"+
+  "<td>"+fmt(x.rsi14)+"</td>"+
+  "<td>"+fmt(x.macd,4)+"</td>"+
+  "<td>"+fmt(x.sma20)+"</td>"+
+  "<td>"+fmt(x.sma50)+"</td>"+
+  "<td>"+fmt(x.sma200)+"</td>"+
+  "<td><button class='btn' onclick='toggleWatch(\""+sym+"\")'>"+(tracked?"★":"☆")+"</button></td></tr>";
+ }).join("")||"<tr><td colspan='10'>Bu filtrede hisse bulunamadı.</td></tr>";
+}
+
+function toggleWatch(sym){
+ if(watch.includes(sym))watch=watch.filter(x=>x!==sym);
+ else watch.push(sym);
+ localStorage.setItem("bist_watch",JSON.stringify(watch));
+ renderStocks();
+ renderWatch();
+}
+function renderWatch(){
+ const list=marketData.filter(x=>watch.includes(getSymbol(x)));
+ el("watchList").innerHTML=list.map(x=>"<div class='item'><b>"+getSymbol(x)+"</b> — "+fmt(x.price)+" TL — "+fmt(x.change_pct)+"% <button class='btn' onclick='toggleWatch(\""+getSymbol(x)+"\")'>Çıkar</button></div>").join("")||"Henüz takip edilen ve verisi bulunan hisse yok.";
+}
+
+document.querySelectorAll("nav button").forEach(btn=>{
+ btn.addEventListener("click",()=>{
+  document.querySelectorAll("nav button").forEach(b=>b.classList.remove("active"));
+  btn.classList.add("active");
+  document.querySelectorAll("main section").forEach(s=>s.classList.add("hidden"));
+  el(btn.dataset.tab).classList.remove("hidden");
+ });
 });
-let s=el("sirala").value;
-arr.sort((a,b)=>{
-let av=s==="score"?puan(a).score:sayi(a[s])??-Infinity;
-let bv=s==="score"?puan(b).score:sayi(b[s])??-Infinity;
-return bv-av;
-});
-el("liste").innerHTML=arr.length?`<table><tr><th>Hisse</th><th>Fiyat</th><th>Kalite</th><th>F/K</th><th>İşlem</th></tr>`+
-arr.map(x=>`<tr><td><b>${temiz(x.symbol)}</b><br><small>${temiz(x.name||"")}</small></td><td>${sayi(x.price)??"Eksik"}</td><td>${puan(x).score}/100</td><td>${sayi(x.pe)??"Eksik"}</td><td><button onclick="ekle('${temiz(x.symbol)}')">Takip</button> <button class="btn2" onclick="incele('${temiz(x.symbol)}')">İncele</button></td></tr>`).join("")+"</table>":"Eşleşen hisse bulunamadı.";
-el("takip").innerHTML=takip.length?takip.map(s=>`<p>${temiz(s)} <button class="btn2" onclick="cikar('${temiz(s)}')">Çıkar</button></p>`).join(""):"Listeniz boş.";
-}
-function ekle(s){
-if(!takip.includes(s))takip.push(s);
-kaydet();baslat();
-}
-function cikar(s){
-takip=takip.filter(x=>x!==s);kaydet();baslat();
-}
-function incele(s){
-let x=hisseler.find(h=>h.symbol===s);
-if(!x)return;
-el("kod").value=x.symbol;
-el("fiyat").value=x.price||"";
-el("degerHisse").value=s;
-tab("deger",document.querySelectorAll("nav button")[3]);
-el("sonuc").innerHTML=`<p>${temiz(s)} için veriler yüklendi. Adil değer tahminini girin.</p>`;
-}
-function kalite(){
-if(!hisseler.length){el("kaliteSonuc").textContent="Analiz için veri yükleyin.";return}
-el("kaliteSonuc").innerHTML="<table><tr><th>Hisse</th><th>Puan</th><th>Veri kapsamı</th><th>Durum</th></tr>"+
-hisseler.map(x=>{
-let p=puan(x);
-let durum=p.used<4?"Yetersiz veri":p.score>=70?"Olumlu ön inceleme":p.score>=45?"Orta":"Zayıf";
-return `<tr><td>${temiz(x.symbol)}</td><td>${p.score}/100</td><td>${p.used}/6</td><td>${durum}</td></tr>`;
-}).join("")+"</table>";
-}
-function risk(){
-if(!hisseler.length){el("riskSonuc").textContent="Finansal veri yüklenmedi.";return}
-el("riskSonuc").innerHTML="<table><tr><th>Hisse</th><th>Net borç</th><th>Faaliyet nakdi</th><th>Risk ön incelemesi</th></tr>"+
-hisseler.map(x=>`<tr><td>${temiz(x.symbol)}</td><td>${sayi(x.net_debt)??"Eksik"}</td><td>${sayi(x.operating_cash_flow)??"Eksik"}</td><td>${riskSeviye(x)}</td></tr>`).join("")+"</table><p class='muted'>Bu sınıflandırma sınırlı CSV alanlarına dayanır; vade, faiz, sektör ve nakit yeterliliği incelenmeden kesin risk kararı verilemez.</p>";
-}
-function ozet(){
-if(!hisseler.length){el("ozet").textContent="Henüz veri yüklenmedi.";return}
-let yeterli=hisseler.filter(x=>puan(x).used>=4);
-let kaliteli=yeterli.filter(x=>puan(x).score>=70);
-el("ozet").innerHTML=`<p>Toplam kayıt: <b>${hisseler.length}</b></p><p>En az 4 kalite alanı bulunan: <b>${yeterli.length}</b></p><p>70 ve üzeri kalite puanı: <b>${kaliteli.length}</b></p><p class="muted">Puan, yatırım kararı veya alım sinyali değildir.</p>`;
-}
-function hesapla(){
-let f=sayi(el("fiyat").value),a=sayi(el("adil").value),m=sayi(el("marj").value);
-if(f===null||a===null||f<=0||a<=0||m===null||m<0||m>=100){
-el("sonuc").textContent="Geçerli fiyat, adil değer ve marj girin.";return;
-}
-let isk=(a-f)/a*100,al=a*(1-m/100);
-el("sonuc").innerHTML=`<h3>Adil değer: ${a.toFixed(2)} TL</h3><p>Mevcut fiyat: ${f.toFixed(2)} TL</p><p>Adil değere göre iskonto: <b class="${isk>0?'good':'bad'}">%${isk.toFixed(2)}</b></p><p>Güvenlik marjlı fiyat: <b>${al.toFixed(2)} TL</b></p><p>${f<=al?"Girilen varsayımlara göre güvenlik marjı karşılanıyor.":"Girilen varsayımlara göre güvenlik marjı karşılanmıyor."}</p>`;
-}
-function degerSecenekleri(){
-el("degerHisse").innerHTML='<option value="">Hisse seçin</option>'+hisseler.map(x=>`<option value="${temiz(x.symbol)}">${temiz(x.symbol)}</option>`).join("");
-}
-function seciliHisse(){
-let x=hisseler.find(h=>h.symbol===el("degerHisse").value);
-if(!x)return;
-el("kod").value=x.symbol;el("fiyat").value=x.price||"";
-}
-function indir(dosya,icerik,tur){
-let blob=new Blob([icerik],{type:tur});
-let url=URL.createObjectURL(blob),a=document.createElement("a");
-a.href=url;a.download=dosya;a.click();URL.revokeObjectURL(url);
-}
-function sablon(){
-let baslik="symbol,name,price,pe,pb,ev_ebitda,roe,roa,roic,net_debt,operating_cash_flow,revenue_growth,profit_growth,equity_growth,eps,dividend_yield";
-indir("bist_veri_sablonu.csv","\uFEFF"+baslik+"\n","text/csv;charset=utf-8");
-}
-function ornekIndir(){
-let csv="symbol,name,price,pe,pb,ev_ebitda,roe,roa,roic,net_debt,operating_cash_flow,revenue_growth,profit_growth,equity_growth,eps,dividend_yield\n"+"ORNEK,Örnek şirket,100,12,2,7,18,9,14,500000,250000,15,20,12,8,3\n";
-indir("ornek_veri.csv","\uFEFF"+csv,"text/csv;charset=utf-8");
-}
-baslat();
+["search","filter","sort","order"].forEach(id=>el(id).addEventListener(id==="search"?"input":"change",renderStocks));
+
+loadData();
 </script>
 </body>
 </html>
