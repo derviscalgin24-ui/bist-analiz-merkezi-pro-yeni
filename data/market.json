@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T17:20:15.316815+00:00",
-  "started_at": "2026-12-28T17:17:23.325582+00:00",
+  "updated_at": "2026-12-29T22:22:20.622279+00:00",
+  "started_at": "2026-12-29T22:19:36.633366+00:00",
   "source": "KAP + Yahoo Finance",
   "universe_source": "https://www.kap.org.tr/tr/api/company/items/IGS/A",
   "price_source": "Yahoo Finance",
   "price_note": "Gecikmeli günlük veri. Anlık BIST fiyatı değildir.",
-  "universe_count": 712,
+  "universe_count": 707,
   "success_count": 606,
-  "error_count": 106,
-  "coverage_pct": 85.11,
+  "error_count": 101,
+  "coverage_pct": 85.71,
   "history_days": 260,
   "errors": [
     {
@@ -18,10 +18,6 @@
     },
     {
       "symbol": "AKCVR",
-      "reason": "Yeterli fiyat geçmişi yok."
-    },
-    {
-      "symbol": "AKDFA",
       "reason": "Yeterli fiyat geçmişi yok."
     },
     {
@@ -34,10 +30,6 @@
     },
     {
       "symbol": "AKTVK",
-      "reason": "Yeterli fiyat geçmişi yok."
-    },
-    {
-      "symbol": "ALJF",
       "reason": "Yeterli fiyat geçmişi yok."
     },
     {
@@ -126,10 +118,6 @@
     },
     {
       "symbol": "DNZEN",
-      "reason": "Yeterli fiyat geçmişi yok."
-    },
-    {
-      "symbol": "DOGVY",
       "reason": "Yeterli fiyat geçmişi yok."
     },
     {
@@ -225,10 +213,6 @@
       "reason": "Yeterli fiyat geçmişi yok."
     },
     {
-      "symbol": "HUZFA",
-      "reason": "Yeterli fiyat geçmişi yok."
-    },
-    {
       "symbol": "INALR",
       "reason": "Yeterli fiyat geçmişi yok."
     },
@@ -294,10 +278,6 @@
     },
     {
       "symbol": "MDIAZ",
-      "reason": "Yeterli fiyat geçmişi yok."
-    },
-    {
-      "symbol": "MILKS",
       "reason": "Yeterli fiyat geçmişi yok."
     },
     {
@@ -6695,12 +6675,12 @@
       "change_pct": -2.89,
       "open": 18.76,
       "high": 19.49,
-      "low": 18.04,
+      "low": 17.99,
       "volume": 1474691,
       "adjusted_close": 18.17,
       "average_volume20": 1554517.0,
       "volume_ratio20": 0.95,
-      "atr14": 1.1812,
+      "atr14": 1.1848,
       "rsi14": 45.18,
       "macd": -0.2495,
       "macd_signal": -0.534,
@@ -6713,9 +6693,9 @@
       "bollinger_upper": 20.0694,
       "bollinger_middle": 18.1595,
       "bollinger_lower": 16.2496,
-      "adx14": 26.8,
-      "plus_di14": 22.64,
-      "minus_di14": 22.04,
+      "adx14": 26.76,
+      "plus_di14": 22.57,
+      "minus_di14": 22.27,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -8976,7 +8956,7 @@
           "date": "2026-12-28",
           "open": 18.76,
           "high": 19.49,
-          "low": 18.04,
+          "low": 17.99,
           "close": 18.17,
           "adj_close": 18.17,
           "volume": 1474691
@@ -13582,13 +13562,13 @@
       "previous_close": 14.28,
       "change_pct": -2.52,
       "open": 14.26,
-      "high": 14.34,
+      "high": 14.35,
       "low": 13.9,
       "volume": 46125514,
       "adjusted_close": 13.92,
       "average_volume20": 27879063.0,
       "volume_ratio20": 1.65,
-      "atr14": 0.46,
+      "atr14": 0.4607,
       "rsi14": 32.55,
       "macd": -0.4611,
       "macd_signal": -0.3967,
@@ -13602,8 +13582,8 @@
       "bollinger_middle": 14.926,
       "bollinger_lower": 13.9153,
       "adx14": 27.64,
-      "plus_di14": 12.84,
-      "minus_di14": 28.53,
+      "plus_di14": 12.82,
+      "minus_di14": 28.48,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -14120,7 +14100,7 @@
           "high": 17.92,
           "low": 17.33,
           "close": 17.51,
-          "adj_close": 17.2017,
+          "adj_close": 17.2018,
           "volume": 32976632
         },
         {
@@ -15863,7 +15843,7 @@
         {
           "date": "2026-12-28",
           "open": 14.26,
-          "high": 14.34,
+          "high": 14.35,
           "low": 13.9,
           "close": 13.92,
           "adj_close": 13.92,
@@ -15880,9 +15860,9 @@
       "open": 9.76,
       "high": 9.78,
       "low": 9.61,
-      "volume": 860439,
+      "volume": 861669,
       "adjusted_close": 9.63,
-      "average_volume20": 1207025.0,
+      "average_volume20": 1207086.0,
       "volume_ratio20": 0.71,
       "atr14": 0.287,
       "rsi14": 36.11,
@@ -18163,7 +18143,7 @@
           "low": 9.61,
           "close": 9.63,
           "adj_close": 9.63,
-          "volume": 860439
+          "volume": 861669
         }
       ]
     },
@@ -18174,13 +18154,13 @@
       "previous_close": 210.8,
       "change_pct": 0.57,
       "open": 209.9,
-      "high": 212.9,
+      "high": 213.0,
       "low": 207.2,
-      "volume": 314388,
+      "volume": 314390,
       "adjusted_close": 212.0,
       "average_volume20": 186962.0,
       "volume_ratio20": 1.68,
-      "atr14": 5.8748,
+      "atr14": 5.882,
       "rsi14": 58.46,
       "macd": 0.8117,
       "macd_signal": -0.9735,
@@ -18194,8 +18174,8 @@
       "bollinger_middle": 203.595,
       "bollinger_lower": 193.2491,
       "adx14": 23.5,
-      "plus_di14": 19.66,
-      "minus_di14": 15.04,
+      "plus_di14": 19.64,
+      "minus_di14": 15.02,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -20455,11 +20435,11 @@
         {
           "date": "2026-12-28",
           "open": 209.9,
-          "high": 212.9,
+          "high": 213.0,
           "low": 207.2,
           "close": 212.0,
           "adj_close": 212.0,
-          "volume": 314388
+          "volume": 314390
         }
       ]
     },
@@ -36544,9 +36524,9 @@
       "open": 6.62,
       "high": 6.77,
       "low": 6.5,
-      "volume": 2676919,
+      "volume": 2685457,
       "adjusted_close": 6.5,
-      "average_volume20": 10334076.0,
+      "average_volume20": 10334503.0,
       "volume_ratio20": 0.26,
       "atr14": 0.3861,
       "rsi14": 42.94,
@@ -38827,7 +38807,7 @@
           "low": 6.5,
           "close": 6.5,
           "adj_close": 6.5,
-          "volume": 2676919
+          "volume": 2685457
         }
       ]
     },
@@ -50068,7 +50048,7 @@
       "open": 174.0,
       "high": 178.8,
       "low": 172.0,
-      "volume": 28168,
+      "volume": 28181,
       "adjusted_close": 178.5,
       "average_volume20": 14678.0,
       "volume_ratio20": 1.92,
@@ -50118,7 +50098,7 @@
           "high": 199.9,
           "low": 192.9,
           "close": 197.9,
-          "adj_close": 187.6347,
+          "adj_close": 187.6348,
           "volume": 18612
         },
         {
@@ -50253,7 +50233,7 @@
           "high": 202.4,
           "low": 199.5,
           "close": 201.8,
-          "adj_close": 191.3325,
+          "adj_close": 191.3324,
           "volume": 16071
         },
         {
@@ -50298,7 +50278,7 @@
           "high": 212.7,
           "low": 207.5,
           "close": 208.0,
-          "adj_close": 197.2109,
+          "adj_close": 197.2108,
           "volume": 24279
         },
         {
@@ -50334,7 +50314,7 @@
           "high": 225.0,
           "low": 218.8,
           "close": 222.0,
-          "adj_close": 210.4846,
+          "adj_close": 210.4847,
           "volume": 29969
         },
         {
@@ -50343,7 +50323,7 @@
           "high": 225.0,
           "low": 219.5,
           "close": 222.0,
-          "adj_close": 210.4846,
+          "adj_close": 210.4847,
           "volume": 33920
         },
         {
@@ -50469,7 +50449,7 @@
           "high": 223.8,
           "low": 215.4,
           "close": 218.0,
-          "adj_close": 206.6921,
+          "adj_close": 206.6922,
           "volume": 16129
         },
         {
@@ -50514,7 +50494,7 @@
           "high": 219.6,
           "low": 212.0,
           "close": 217.4,
-          "adj_close": 206.1232,
+          "adj_close": 206.1233,
           "volume": 18466
         },
         {
@@ -50559,7 +50539,7 @@
           "high": 228.0,
           "low": 220.0,
           "close": 225.9,
-          "adj_close": 214.1824,
+          "adj_close": 214.1823,
           "volume": 24955
         },
         {
@@ -50640,7 +50620,7 @@
           "high": 292.25,
           "low": 254.0,
           "close": 284.0,
-          "adj_close": 269.2686,
+          "adj_close": 269.2687,
           "volume": 120231
         },
         {
@@ -50649,7 +50629,7 @@
           "high": 292.25,
           "low": 267.0,
           "close": 287.0,
-          "adj_close": 272.1131,
+          "adj_close": 272.113,
           "volume": 71032
         },
         {
@@ -52351,7 +52331,7 @@
           "low": 172.0,
           "close": 178.5,
           "adj_close": 178.5,
-          "volume": 28168
+          "volume": 28181
         }
       ]
     },
@@ -59251,12 +59231,12 @@
       "change_pct": -4.63,
       "open": 13.91,
       "high": 14.21,
-      "low": 13.25,
+      "low": 13.22,
       "volume": 1198793,
       "adjusted_close": 13.4,
       "average_volume20": 1600044.0,
       "volume_ratio20": 0.75,
-      "atr14": 1.093,
+      "atr14": 1.0951,
       "rsi14": 52.29,
       "macd": 0.205,
       "macd_signal": -0.0495,
@@ -59269,9 +59249,9 @@
       "bollinger_upper": 14.7308,
       "bollinger_middle": 12.545,
       "bollinger_lower": 10.3592,
-      "adx14": 25.6,
-      "plus_di14": 27.01,
-      "minus_di14": 14.93,
+      "adx14": 25.56,
+      "plus_di14": 26.96,
+      "minus_di14": 15.1,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -61532,7 +61512,7 @@
           "date": "2026-12-28",
           "open": 13.91,
           "high": 14.21,
-          "low": 13.25,
+          "low": 13.22,
           "close": 13.4,
           "adj_close": 13.4,
           "volume": 1198793
@@ -66140,9 +66120,9 @@
       "open": 18.9,
       "high": 19.01,
       "low": 18.45,
-      "volume": 1128703,
+      "volume": 1128733,
       "adjusted_close": 18.52,
-      "average_volume20": 1632387.0,
+      "average_volume20": 1632389.0,
       "volume_ratio20": 0.69,
       "atr14": 0.8514,
       "rsi14": 37.91,
@@ -67136,7 +67116,7 @@
           "low": 18.45,
           "close": 18.52,
           "adj_close": 18.52,
-          "volume": 1128703
+          "volume": 1128733
         }
       ]
     },
@@ -67149,9 +67129,9 @@
       "open": 717.0,
       "high": 717.0,
       "low": 653.5,
-      "volume": 25196,
+      "volume": 25282,
       "adjusted_close": 673.0,
-      "average_volume20": 34985.0,
+      "average_volume20": 34989.0,
       "volume_ratio20": 0.72,
       "atr14": 29.6504,
       "rsi14": 59.06,
@@ -69432,7 +69412,7 @@
           "low": 653.5,
           "close": 673.0,
           "adj_close": 673.0,
-          "volume": 25196
+          "volume": 25282
         }
       ]
     },
@@ -76333,9 +76313,9 @@
       "open": 4.4,
       "high": 4.42,
       "low": 4.17,
-      "volume": 859355,
+      "volume": 859832,
       "adjusted_close": 4.28,
-      "average_volume20": 685529.0,
+      "average_volume20": 685553.0,
       "volume_ratio20": 1.25,
       "atr14": 0.1929,
       "rsi14": 45.03,
@@ -78616,7 +78596,7 @@
           "low": 4.17,
           "close": 4.28,
           "adj_close": 4.28,
-          "volume": 859355
+          "volume": 859832
         }
       ]
     },
@@ -92404,12 +92384,12 @@
       "change_pct": -0.91,
       "open": 81.95,
       "high": 82.1,
-      "low": 80.15,
-      "volume": 751024,
+      "low": 80.0,
+      "volume": 751675,
       "adjusted_close": 81.25,
-      "average_volume20": 855271.0,
+      "average_volume20": 855304.0,
       "volume_ratio20": 0.88,
-      "atr14": 2.9956,
+      "atr14": 3.0063,
       "rsi14": 46.39,
       "macd": -1.5937,
       "macd_signal": -2.4437,
@@ -92422,9 +92402,9 @@
       "bollinger_upper": 84.4142,
       "bollinger_middle": 80.09,
       "bollinger_lower": 75.7658,
-      "adx14": 32.49,
-      "plus_di14": 25.22,
-      "minus_di14": 14.95,
+      "adx14": 32.41,
+      "plus_di14": 25.13,
+      "minus_di14": 15.25,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -94685,10 +94665,10 @@
           "date": "2026-12-28",
           "open": 81.95,
           "high": 82.1,
-          "low": 80.15,
+          "low": 80.0,
           "close": 81.25,
           "adj_close": 81.25,
-          "volume": 751024
+          "volume": 751675
         }
       ]
     },
@@ -101588,12 +101568,12 @@
       "change_pct": -3.04,
       "open": 49.28,
       "high": 50.0,
-      "low": 47.08,
+      "low": 47.06,
       "volume": 6916929,
       "adjusted_close": 47.28,
       "average_volume20": 5074394.0,
       "volume_ratio20": 1.36,
-      "atr14": 2.6821,
+      "atr14": 2.6835,
       "rsi14": 52.6,
       "macd": -0.5075,
       "macd_signal": -1.5092,
@@ -101607,8 +101587,8 @@
       "bollinger_middle": 43.9661,
       "bollinger_lower": 39.4118,
       "adx14": 21.43,
-      "plus_di14": 26.74,
-      "minus_di14": 15.74,
+      "plus_di14": 26.73,
+      "minus_di14": 15.73,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -103869,7 +103849,7 @@
           "date": "2026-12-28",
           "open": 49.28,
           "high": 50.0,
-          "low": 47.08,
+          "low": 47.06,
           "close": 47.28,
           "adj_close": 47.28,
           "volume": 6916929
@@ -140234,10 +140214,10 @@
       "open": 65.0,
       "high": 65.5,
       "low": 65.0,
-      "volume": 15782,
+      "volume": 16909,
       "adjusted_close": 65.5,
-      "average_volume20": 16482.0,
-      "volume_ratio20": 0.96,
+      "average_volume20": 16538.0,
+      "volume_ratio20": 1.02,
       "atr14": 3.5411,
       "rsi14": 51.22,
       "macd": -0.8757,
@@ -142517,7 +142497,7 @@
           "low": 65.0,
           "close": 65.5,
           "adj_close": 65.5,
-          "volume": 15782
+          "volume": 16909
         }
       ]
     },
@@ -147122,9 +147102,9 @@
       "open": 1.57,
       "high": 1.58,
       "low": 1.38,
-      "volume": 14211254,
+      "volume": 14241987,
       "adjusted_close": 1.38,
-      "average_volume20": 7190200.0,
+      "average_volume20": 7191737.0,
       "volume_ratio20": 1.98,
       "atr14": 0.1194,
       "rsi14": 33.82,
@@ -149405,7 +149385,7 @@
           "low": 1.38,
           "close": 1.38,
           "adj_close": 1.38,
-          "volume": 14211254
+          "volume": 14241987
         }
       ]
     },
@@ -149621,7 +149601,7 @@
           "high": 58.1,
           "low": 56.5,
           "close": 57.6,
-          "adj_close": 53.1721,
+          "adj_close": 53.172,
           "volume": 1745785
         },
         {
@@ -154010,9 +153990,9 @@
       "open": 280.75,
       "high": 282.0,
       "low": 273.5,
-      "volume": 21433,
+      "volume": 21514,
       "adjusted_close": 274.5,
-      "average_volume20": 35867.0,
+      "average_volume20": 35872.0,
       "volume_ratio20": 0.6,
       "atr14": 12.3107,
       "rsi14": 42.64,
@@ -156293,7 +156273,7 @@
           "low": 273.5,
           "close": 274.5,
           "adj_close": 274.5,
-          "volume": 21433
+          "volume": 21514
         }
       ]
     },
@@ -156304,13 +156284,13 @@
       "previous_close": 16.0,
       "change_pct": 2.25,
       "open": 16.0,
-      "high": 16.48,
+      "high": 16.49,
       "low": 15.7,
       "volume": 3555500,
       "adjusted_close": 16.36,
       "average_volume20": 7454363.0,
       "volume_ratio20": 0.48,
-      "atr14": 0.8708,
+      "atr14": 0.8715,
       "rsi14": 44.89,
       "macd": -1.0328,
       "macd_signal": -1.2975,
@@ -156323,9 +156303,9 @@
       "bollinger_upper": 17.8701,
       "bollinger_middle": 16.016,
       "bollinger_lower": 14.1619,
-      "adx14": 22.07,
-      "plus_di14": 20.77,
-      "minus_di14": 26.26,
+      "adx14": 22.06,
+      "plus_di14": 20.84,
+      "minus_di14": 26.24,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -158585,7 +158565,7 @@
         {
           "date": "2026-12-28",
           "open": 16.0,
-          "high": 16.48,
+          "high": 16.49,
           "low": 15.7,
           "close": 16.36,
           "adj_close": 16.36,
@@ -158602,9 +158582,9 @@
       "open": 21.0,
       "high": 21.3,
       "low": 20.6,
-      "volume": 150863,
+      "volume": 150976,
       "adjusted_close": 20.66,
-      "average_volume20": 224032.0,
+      "average_volume20": 224037.0,
       "volume_ratio20": 0.67,
       "atr14": 0.7525,
       "rsi14": 37.88,
@@ -160885,7 +160865,7 @@
           "low": 20.6,
           "close": 20.66,
           "adj_close": 20.66,
-          "volume": 150863
+          "volume": 150976
         }
       ]
     },
@@ -165490,9 +165470,9 @@
       "open": 2.08,
       "high": 2.13,
       "low": 2.04,
-      "volume": 1908476,
+      "volume": 1919330,
       "adjusted_close": 2.05,
-      "average_volume20": 3778545.0,
+      "average_volume20": 3779088.0,
       "volume_ratio20": 0.51,
       "atr14": 0.1217,
       "rsi14": 39.74,
@@ -167773,7 +167753,7 @@
           "low": 2.04,
           "close": 2.05,
           "adj_close": 2.05,
-          "volume": 1908476
+          "volume": 1919330
         }
       ]
     },
@@ -181562,10 +181542,10 @@
       "open": 3.25,
       "high": 3.25,
       "low": 2.96,
-      "volume": 1471200,
+      "volume": 1499380,
       "adjusted_close": 2.96,
-      "average_volume20": 326996.0,
-      "volume_ratio20": 4.5,
+      "average_volume20": 328405.0,
+      "volume_ratio20": 4.57,
       "atr14": 0.2347,
       "rsi14": 22.65,
       "macd": -0.3604,
@@ -183845,7 +183825,7 @@
           "low": 2.96,
           "close": 2.96,
           "adj_close": 2.96,
-          "volume": 1471200
+          "volume": 1499380
         }
       ]
     },
@@ -183858,10 +183838,10 @@
       "open": 8.87,
       "high": 9.0,
       "low": 8.87,
-      "volume": 45090,
+      "volume": 57381,
       "adjusted_close": 9.0,
-      "average_volume20": 36827.0,
-      "volume_ratio20": 1.22,
+      "average_volume20": 37441.0,
+      "volume_ratio20": 1.53,
       "atr14": 0.3038,
       "rsi14": 47.79,
       "macd": -0.2409,
@@ -186141,7 +186121,7 @@
           "low": 8.87,
           "close": 9.0,
           "adj_close": 9.0,
-          "volume": 45090
+          "volume": 57381
         }
       ]
     },
@@ -186152,13 +186132,13 @@
       "previous_close": 33.74,
       "change_pct": 1.66,
       "open": 33.72,
-      "high": 35.12,
+      "high": 35.4,
       "low": 33.44,
       "volume": 773723,
       "adjusted_close": 34.3,
       "average_volume20": 839895.0,
       "volume_ratio20": 0.92,
-      "atr14": 1.5573,
+      "atr14": 1.5773,
       "rsi14": 57.45,
       "macd": -0.2406,
       "macd_signal": -0.8207,
@@ -186171,9 +186151,9 @@
       "bollinger_upper": 35.1069,
       "bollinger_middle": 31.756,
       "bollinger_lower": 28.4051,
-      "adx14": 18.38,
-      "plus_di14": 29.01,
-      "minus_di14": 15.67,
+      "adx14": 18.52,
+      "plus_di14": 29.91,
+      "minus_di14": 15.47,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -188433,7 +188413,7 @@
         {
           "date": "2026-12-28",
           "open": 33.72,
-          "high": 35.12,
+          "high": 35.4,
           "low": 33.44,
           "close": 34.3,
           "adj_close": 34.3,
@@ -214675,7 +214655,7 @@
           "high": 281.75,
           "low": 271.5,
           "close": 276.75,
-          "adj_close": 271.9318,
+          "adj_close": 271.9317,
           "volume": 17091928
         },
         {
@@ -214756,7 +214736,7 @@
           "high": 323.75,
           "low": 311.0,
           "close": 323.5,
-          "adj_close": 317.8678,
+          "adj_close": 317.8679,
           "volume": 19027372
         },
         {
@@ -214900,7 +214880,7 @@
           "high": 354.25,
           "low": 344.25,
           "close": 352.0,
-          "adj_close": 345.8717,
+          "adj_close": 345.8716,
           "volume": 12583698
         },
         {
@@ -214981,7 +214961,7 @@
           "high": 348.5,
           "low": 336.25,
           "close": 342.0,
-          "adj_close": 336.0458,
+          "adj_close": 336.0457,
           "volume": 11256302
         },
         {
@@ -215323,7 +215303,7 @@
           "high": 382.5,
           "low": 372.0,
           "close": 373.0,
-          "adj_close": 366.506,
+          "adj_close": 366.5061,
           "volume": 6890688
         },
         {
@@ -215332,7 +215312,7 @@
           "high": 385.25,
           "low": 371.25,
           "close": 382.5,
-          "adj_close": 375.8407,
+          "adj_close": 375.8406,
           "volume": 11981354
         },
         {
@@ -215422,7 +215402,7 @@
           "high": 375.5,
           "low": 364.25,
           "close": 373.5,
-          "adj_close": 366.9973,
+          "adj_close": 366.9974,
           "volume": 7269616
         },
         {
@@ -215458,7 +215438,7 @@
           "high": 396.0,
           "low": 385.75,
           "close": 387.25,
-          "adj_close": 380.508,
+          "adj_close": 380.5079,
           "volume": 8914592
         },
         {
@@ -215485,7 +215465,7 @@
           "high": 425.0,
           "low": 409.25,
           "close": 414.0,
-          "adj_close": 406.7922,
+          "adj_close": 406.7923,
           "volume": 8115738
         },
         {
@@ -215503,7 +215483,7 @@
           "high": 403.0,
           "low": 388.0,
           "close": 392.5,
-          "adj_close": 385.6665,
+          "adj_close": 385.6666,
           "volume": 8402236
         },
         {
@@ -215548,7 +215528,7 @@
           "high": 380.75,
           "low": 371.75,
           "close": 373.0,
-          "adj_close": 366.506,
+          "adj_close": 366.5061,
           "volume": 6394478
         },
         {
@@ -215584,7 +215564,7 @@
           "high": 385.5,
           "low": 370.0,
           "close": 373.0,
-          "adj_close": 366.506,
+          "adj_close": 366.5061,
           "volume": 9543504
         },
         {
@@ -215593,7 +215573,7 @@
           "high": 379.75,
           "low": 371.0,
           "close": 377.25,
-          "adj_close": 370.6821,
+          "adj_close": 370.682,
           "volume": 8120554
         },
         {
@@ -215602,7 +215582,7 @@
           "high": 380.5,
           "low": 370.25,
           "close": 377.25,
-          "adj_close": 370.6821,
+          "adj_close": 370.682,
           "volume": 7769593
         },
         {
@@ -215674,7 +215654,7 @@
           "high": 391.75,
           "low": 378.5,
           "close": 391.75,
-          "adj_close": 386.9345,
+          "adj_close": 386.9344,
           "volume": 10773997
         },
         {
@@ -215710,7 +215690,7 @@
           "high": 384.5,
           "low": 373.0,
           "close": 374.0,
-          "adj_close": 369.4026,
+          "adj_close": 369.4027,
           "volume": 6703810
         },
         {
@@ -215800,7 +215780,7 @@
           "high": 377.0,
           "low": 365.0,
           "close": 375.75,
-          "adj_close": 371.1312,
+          "adj_close": 371.1311,
           "volume": 12352951
         },
         {
@@ -215845,7 +215825,7 @@
           "high": 398.25,
           "low": 385.75,
           "close": 396.25,
-          "adj_close": 391.3792,
+          "adj_close": 391.3791,
           "volume": 12996064
         },
         {
@@ -215854,7 +215834,7 @@
           "high": 396.5,
           "low": 383.75,
           "close": 386.0,
-          "adj_close": 381.2552,
+          "adj_close": 381.2551,
           "volume": 10914531
         },
         {
@@ -215863,7 +215843,7 @@
           "high": 401.25,
           "low": 384.0,
           "close": 400.0,
-          "adj_close": 395.083,
+          "adj_close": 395.0831,
           "volume": 12564572
         },
         {
@@ -215998,7 +215978,7 @@
           "high": 391.0,
           "low": 383.5,
           "close": 384.25,
-          "adj_close": 379.5266,
+          "adj_close": 379.5267,
           "volume": 6758927
         },
         {
@@ -216097,7 +216077,7 @@
           "high": 417.5,
           "low": 409.75,
           "close": 417.5,
-          "adj_close": 412.368,
+          "adj_close": 412.3679,
           "volume": 8502633
         },
         {
@@ -216133,7 +216113,7 @@
           "high": 417.0,
           "low": 401.5,
           "close": 405.5,
-          "adj_close": 400.5155,
+          "adj_close": 400.5154,
           "volume": 16366862
         },
         {
@@ -216169,7 +216149,7 @@
           "high": 417.75,
           "low": 411.5,
           "close": 415.75,
-          "adj_close": 410.6395,
+          "adj_close": 410.6394,
           "volume": 7977273
         },
         {
@@ -216232,7 +216212,7 @@
           "high": 431.5,
           "low": 415.75,
           "close": 415.75,
-          "adj_close": 410.6395,
+          "adj_close": 410.6394,
           "volume": 8206511
         },
         {
@@ -238351,9 +238331,9 @@
       "open": 5.0,
       "high": 5.25,
       "low": 4.84,
-      "volume": 2894770,
+      "volume": 2897022,
       "adjusted_close": 5.05,
-      "average_volume20": 1288142.0,
+      "average_volume20": 1288254.0,
       "volume_ratio20": 2.25,
       "atr14": 0.1611,
       "rsi14": 58.65,
@@ -240634,7 +240614,7 @@
           "low": 4.84,
           "close": 5.05,
           "adj_close": 5.05,
-          "volume": 2894770
+          "volume": 2897022
         }
       ]
     },
@@ -245239,9 +245219,9 @@
       "open": 4.74,
       "high": 4.8,
       "low": 4.59,
-      "volume": 3543205,
+      "volume": 3543729,
       "adjusted_close": 4.75,
-      "average_volume20": 2081339.0,
+      "average_volume20": 2081365.0,
       "volume_ratio20": 1.7,
       "atr14": 0.1861,
       "rsi14": 68.88,
@@ -247522,7 +247502,7 @@
           "low": 4.59,
           "close": 4.75,
           "adj_close": 4.75,
-          "volume": 3543205
+          "volume": 3543729
         }
       ]
     },
@@ -247535,10 +247515,10 @@
       "open": 4.61,
       "high": 4.65,
       "low": 4.55,
-      "volume": 169498,
+      "volume": 171932,
       "adjusted_close": 4.6,
-      "average_volume20": 208251.0,
-      "volume_ratio20": 0.81,
+      "average_volume20": 208373.0,
+      "volume_ratio20": 0.83,
       "atr14": 0.1838,
       "rsi14": 42.49,
       "macd": -0.0855,
@@ -249818,7 +249798,7 @@
           "low": 4.55,
           "close": 4.6,
           "adj_close": 4.6,
-          "volume": 169498
+          "volume": 171932
         }
       ]
     },
@@ -252127,9 +252107,9 @@
       "open": 5.29,
       "high": 5.44,
       "low": 5.29,
-      "volume": 160284,
+      "volume": 160530,
       "adjusted_close": 5.44,
-      "average_volume20": 157734.0,
+      "average_volume20": 157746.0,
       "volume_ratio20": 1.02,
       "atr14": 0.3167,
       "rsi14": 44.01,
@@ -254410,7 +254390,7 @@
           "low": 5.29,
           "close": 5.44,
           "adj_close": 5.44,
-          "volume": 160284
+          "volume": 160530
         }
       ]
     },
@@ -265902,12 +265882,12 @@
       "change_pct": -0.54,
       "open": 1124.0,
       "high": 1131.0,
-      "low": 1106.0,
+      "low": 1105.0,
       "volume": 54161,
       "adjusted_close": 1110.0,
       "average_volume20": 53390.0,
       "volume_ratio20": 1.01,
-      "atr14": 44.3878,
+      "atr14": 44.4592,
       "rsi14": 40.66,
       "macd": -21.2373,
       "macd_signal": -19.6124,
@@ -265920,9 +265900,9 @@
       "bollinger_upper": 1226.0526,
       "bollinger_middle": 1152.0,
       "bollinger_lower": 1077.9474,
-      "adx14": 17.8,
-      "plus_di14": 16.68,
-      "minus_di14": 21.41,
+      "adx14": 17.82,
+      "plus_di14": 16.66,
+      "minus_di14": 21.54,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -268183,7 +268163,7 @@
           "date": "2026-12-28",
           "open": 1124.0,
           "high": 1131.0,
-          "low": 1106.0,
+          "low": 1105.0,
           "close": 1110.0,
           "adj_close": 1110.0,
           "volume": 54161
@@ -312706,9 +312686,9 @@
       "open": 1197.0,
       "high": 1214.0,
       "low": 1188.0,
-      "volume": 15641,
+      "volume": 15705,
       "adjusted_close": 1200.0,
-      "average_volume20": 23128.0,
+      "average_volume20": 23131.0,
       "volume_ratio20": 0.68,
       "atr14": 47.3917,
       "rsi14": 46.38,
@@ -314989,7 +314969,7 @@
           "low": 1188.0,
           "close": 1200.0,
           "adj_close": 1200.0,
-          "volume": 15641
+          "volume": 15705
         }
       ]
     },
@@ -328778,10 +328758,10 @@
       "open": 10.77,
       "high": 10.99,
       "low": 10.43,
-      "volume": 554879,
+      "volume": 562606,
       "adjusted_close": 10.65,
-      "average_volume20": 934372.0,
-      "volume_ratio20": 0.59,
+      "average_volume20": 934759.0,
+      "volume_ratio20": 0.6,
       "atr14": 0.83,
       "rsi14": 29.25,
       "macd": -1.4274,
@@ -331061,7 +331041,7 @@
           "low": 10.43,
           "close": 10.65,
           "adj_close": 10.65,
-          "volume": 554879
+          "volume": 562606
         }
       ]
     },
@@ -331074,9 +331054,9 @@
       "open": 10.8,
       "high": 10.95,
       "low": 10.43,
-      "volume": 37132937,
+      "volume": 37157093,
       "adjusted_close": 10.48,
-      "average_volume20": 35242768.0,
+      "average_volume20": 35243976.0,
       "volume_ratio20": 1.05,
       "atr14": 0.655,
       "rsi14": 43.6,
@@ -333357,7 +333337,7 @@
           "low": 10.43,
           "close": 10.48,
           "adj_close": 10.48,
-          "volume": 37132937
+          "volume": 37157093
         }
       ]
     },
@@ -340258,10 +340238,10 @@
       "open": 0.77,
       "high": 0.8,
       "low": 0.74,
-      "volume": 17182439,
+      "volume": 17265643,
       "adjusted_close": 0.76,
-      "average_volume20": 8259595.0,
-      "volume_ratio20": 2.08,
+      "average_volume20": 8263755.0,
+      "volume_ratio20": 2.09,
       "atr14": 0.0387,
       "rsi14": 34.7,
       "macd": -0.0433,
@@ -342541,7 +342521,7 @@
           "low": 0.74,
           "close": 0.76,
           "adj_close": 0.76,
-          "volume": 17182439
+          "volume": 17265643
         }
       ]
     },
@@ -349442,9 +349422,9 @@
       "open": 15.18,
       "high": 15.3,
       "low": 14.41,
-      "volume": 183753,
+      "volume": 184019,
       "adjusted_close": 14.6,
-      "average_volume20": 146750.0,
+      "average_volume20": 146763.0,
       "volume_ratio20": 1.25,
       "atr14": 0.9517,
       "rsi14": 25.36,
@@ -351725,7 +351705,7 @@
           "low": 14.41,
           "close": 14.6,
           "adj_close": 14.6,
-          "volume": 183753
+          "volume": 184019
         }
       ]
     },
@@ -351736,13 +351716,13 @@
       "previous_close": 6.2,
       "change_pct": -0.65,
       "open": 6.23,
-      "high": 6.28,
+      "high": 6.29,
       "low": 6.09,
       "volume": 1390074,
       "adjusted_close": 6.16,
       "average_volume20": 890137.0,
       "volume_ratio20": 1.56,
-      "atr14": 0.244,
+      "atr14": 0.2447,
       "rsi14": 36.61,
       "macd": -0.3084,
       "macd_signal": -0.3357,
@@ -351755,9 +351735,9 @@
       "bollinger_upper": 6.9744,
       "bollinger_middle": 6.3795,
       "bollinger_lower": 5.7846,
-      "adx14": 31.27,
-      "plus_di14": 17.58,
-      "minus_di14": 24.76,
+      "adx14": 31.21,
+      "plus_di14": 17.83,
+      "minus_di14": 24.69,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -354017,7 +353997,7 @@
         {
           "date": "2026-12-28",
           "open": 6.23,
-          "high": 6.28,
+          "high": 6.29,
           "low": 6.09,
           "close": 6.16,
           "adj_close": 6.16,
@@ -354034,9 +354014,9 @@
       "open": 16.51,
       "high": 16.63,
       "low": 16.12,
-      "volume": 166664,
+      "volume": 167532,
       "adjusted_close": 16.13,
-      "average_volume20": 213884.0,
+      "average_volume20": 213927.0,
       "volume_ratio20": 0.78,
       "atr14": 1.0721,
       "rsi14": 25.21,
@@ -356317,7 +356297,7 @@
           "low": 16.12,
           "close": 16.13,
           "adj_close": 16.13,
-          "volume": 166664
+          "volume": 167532
         }
       ]
     },
@@ -358626,9 +358606,9 @@
       "open": 31.4,
       "high": 32.32,
       "low": 30.76,
-      "volume": 396337,
+      "volume": 396499,
       "adjusted_close": 31.4,
-      "average_volume20": 486137.0,
+      "average_volume20": 486145.0,
       "volume_ratio20": 0.82,
       "atr14": 1.8712,
       "rsi14": 33.89,
@@ -360909,7 +360889,7 @@
           "low": 30.76,
           "close": 31.4,
           "adj_close": 31.4,
-          "volume": 396337
+          "volume": 396499
         }
       ]
     },
@@ -386177,12 +386157,12 @@
       "change_pct": -7.27,
       "open": 29.22,
       "high": 30.6,
-      "low": 27.6,
+      "low": 27.32,
       "volume": 439748,
       "adjusted_close": 27.56,
       "average_volume20": 508355.0,
       "volume_ratio20": 0.87,
-      "atr14": 3.3121,
+      "atr14": 3.3321,
       "rsi14": 43.57,
       "macd": -1.5157,
       "macd_signal": -1.264,
@@ -386195,9 +386175,9 @@
       "bollinger_upper": 37.371,
       "bollinger_middle": 30.746,
       "bollinger_lower": 24.121,
-      "adx14": 19.38,
-      "plus_di14": 22.41,
-      "minus_di14": 26.46,
+      "adx14": 19.46,
+      "plus_di14": 22.28,
+      "minus_di14": 26.9,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -388458,7 +388438,7 @@
           "date": "2026-12-28",
           "open": 29.22,
           "high": 30.6,
-          "low": 27.6,
+          "low": 27.32,
           "close": 27.56,
           "adj_close": 27.56,
           "volume": 439748
@@ -390768,13 +390748,13 @@
       "previous_close": 13.14,
       "change_pct": 2.74,
       "open": 13.03,
-      "high": 13.93,
+      "high": 13.96,
       "low": 12.96,
       "volume": 291927,
       "adjusted_close": 13.5,
       "average_volume20": 122458.0,
       "volume_ratio20": 2.38,
-      "atr14": 0.7113,
+      "atr14": 0.7135,
       "rsi14": 50.62,
       "macd": -0.3808,
       "macd_signal": -0.4431,
@@ -390787,9 +390767,9 @@
       "bollinger_upper": 14.3364,
       "bollinger_middle": 13.2695,
       "bollinger_lower": 12.2026,
-      "adx14": 23.94,
-      "plus_di14": 16.96,
-      "minus_di14": 15.53,
+      "adx14": 24.0,
+      "plus_di14": 17.21,
+      "minus_di14": 15.49,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -393049,7 +393029,7 @@
         {
           "date": "2026-12-28",
           "open": 13.03,
-          "high": 13.93,
+          "high": 13.96,
           "low": 12.96,
           "close": 13.5,
           "adj_close": 13.5,
@@ -395356,32 +395336,32 @@
     {
       "symbol": "DUNYH",
       "name": "DÜNYA HOLDİNG A.Ş.",
-      "price": 10.19,
+      "price": 109.1,
       "previous_close": 109.1,
-      "change_pct": -90.66,
-      "open": 10.62,
-      "high": 11.15,
-      "low": 10.1,
-      "volume": 3436827,
-      "adjusted_close": 10.19,
-      "average_volume20": 171841.0,
-      "volume_ratio20": 20.0,
-      "atr14": 7.0714,
-      "rsi14": 0.0,
-      "macd": -7.8903,
-      "macd_signal": -1.5781,
-      "macd_histogram": -6.3122,
-      "sma20": 104.1545,
-      "sma50": 107.1218,
-      "sma200": 108.6054,
-      "ema20": 99.68,
-      "ema50": 105.2212,
-      "bollinger_upper": 148.3884,
-      "bollinger_middle": 104.1545,
-      "bollinger_lower": 59.9206,
+      "change_pct": 0.0,
+      "open": 109.1,
+      "high": 109.1,
+      "low": 109.1,
+      "volume": 0,
+      "adjusted_close": 109.1,
+      "average_volume20": 0.0,
+      "volume_ratio20": null,
+      "atr14": 0.0,
+      "rsi14": 50.0,
+      "macd": 0.0,
+      "macd_signal": 0.0,
+      "macd_histogram": 0.0,
+      "sma20": 109.1,
+      "sma50": 109.1,
+      "sma200": 109.1,
+      "ema20": 109.1,
+      "ema50": 109.1,
+      "bollinger_upper": 109.1,
+      "bollinger_middle": 109.1,
+      "bollinger_lower": 109.1,
       "adx14": null,
-      "plus_di14": 0.0,
-      "minus_di14": 100.0,
+      "plus_di14": null,
+      "minus_di14": null,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -397640,12 +397620,12 @@
         },
         {
           "date": "2026-12-28",
-          "open": 10.62,
-          "high": 11.15,
-          "low": 10.1,
-          "close": 10.19,
-          "adj_close": 10.19,
-          "volume": 3436827
+          "open": 109.1,
+          "high": 109.1,
+          "low": 109.1,
+          "close": 109.1,
+          "adj_close": 109.1,
+          "volume": 0
         }
       ]
     },
@@ -406982,7 +406962,7 @@
           "high": 60.45,
           "low": 59.65,
           "close": 60.2,
-          "adj_close": 59.1563,
+          "adj_close": 59.1562,
           "volume": 451023
         },
         {
@@ -407063,7 +407043,7 @@
           "high": 60.7,
           "low": 59.2,
           "close": 60.2,
-          "adj_close": 59.1563,
+          "adj_close": 59.1562,
           "volume": 835434
         },
         {
@@ -407414,7 +407394,7 @@
           "high": 61.2,
           "low": 60.25,
           "close": 60.65,
-          "adj_close": 59.5985,
+          "adj_close": 59.5984,
           "volume": 513745
         },
         {
@@ -407558,7 +407538,7 @@
           "high": 69.8,
           "low": 67.25,
           "close": 68.05,
-          "adj_close": 66.8702,
+          "adj_close": 66.8701,
           "volume": 803280
         },
         {
@@ -407783,7 +407763,7 @@
           "high": 81.7,
           "low": 80.05,
           "close": 81.35,
-          "adj_close": 79.9395,
+          "adj_close": 79.9396,
           "volume": 315806
         },
         {
@@ -411434,9 +411414,9 @@
       "open": 14.45,
       "high": 15.08,
       "low": 14.45,
-      "volume": 1542627,
+      "volume": 1544037,
       "adjusted_close": 14.75,
-      "average_volume20": 1759774.0,
+      "average_volume20": 1759845.0,
       "volume_ratio20": 0.88,
       "atr14": 0.837,
       "rsi14": 39.34,
@@ -413717,7 +413697,7 @@
           "low": 14.45,
           "close": 14.75,
           "adj_close": 14.75,
-          "volume": 1542627
+          "volume": 1544037
         }
       ]
     },
@@ -418322,9 +418302,9 @@
       "open": 19.1,
       "high": 19.25,
       "low": 18.51,
-      "volume": 249679,
+      "volume": 249729,
       "adjusted_close": 18.51,
-      "average_volume20": 228221.0,
+      "average_volume20": 228224.0,
       "volume_ratio20": 1.09,
       "atr14": 0.7863,
       "rsi14": 26.58,
@@ -420605,7 +420585,7 @@
           "low": 18.51,
           "close": 18.51,
           "adj_close": 18.51,
-          "volume": 249679
+          "volume": 249729
         }
       ]
     },
@@ -425209,12 +425189,12 @@
       "change_pct": -7.03,
       "open": 20.2,
       "high": 20.32,
-      "low": 18.65,
-      "volume": 3591421,
+      "low": 18.64,
+      "volume": 3591447,
       "adjusted_close": 18.78,
-      "average_volume20": 2966529.0,
+      "average_volume20": 2966531.0,
       "volume_ratio20": 1.21,
-      "atr14": 1.2661,
+      "atr14": 1.2669,
       "rsi14": 48.05,
       "macd": 0.4031,
       "macd_signal": 0.5601,
@@ -425227,9 +425207,9 @@
       "bollinger_upper": 21.3748,
       "bollinger_middle": 19.4915,
       "bollinger_lower": 17.6082,
-      "adx14": 15.07,
-      "plus_di14": 19.11,
-      "minus_di14": 22.76,
+      "adx14": 15.08,
+      "plus_di14": 19.1,
+      "minus_di14": 22.8,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -427490,10 +427470,10 @@
           "date": "2026-12-28",
           "open": 20.2,
           "high": 20.32,
-          "low": 18.65,
+          "low": 18.64,
           "close": 18.78,
           "adj_close": 18.78,
-          "volume": 3591421
+          "volume": 3591447
         }
       ]
     },
@@ -429801,12 +429781,12 @@
       "change_pct": -2.01,
       "open": 72.25,
       "high": 72.55,
-      "low": 70.6,
+      "low": 70.5,
       "volume": 206423,
       "adjusted_close": 70.85,
       "average_volume20": 541435.0,
       "volume_ratio20": 0.38,
-      "atr14": 3.634,
+      "atr14": 3.6411,
       "rsi14": 39.09,
       "macd": -3.7981,
       "macd_signal": -3.6997,
@@ -429820,8 +429800,8 @@
       "bollinger_middle": 75.3325,
       "bollinger_lower": 64.7346,
       "adx14": 31.71,
-      "plus_di14": 13.67,
-      "minus_di14": 27.47,
+      "plus_di14": 13.64,
+      "minus_di14": 27.42,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -432082,7 +432062,7 @@
           "date": "2026-12-28",
           "open": 72.25,
           "high": 72.55,
-          "low": 70.6,
+          "low": 70.5,
           "close": 70.85,
           "adj_close": 70.85,
           "volume": 206423
@@ -432283,7 +432263,7 @@
           "high": 27.34,
           "low": 26.44,
           "close": 27.02,
-          "adj_close": 26.1387,
+          "adj_close": 26.1386,
           "volume": 1135681
         },
         {
@@ -440391,9 +440371,9 @@
       "open": 12.98,
       "high": 13.12,
       "low": 12.34,
-      "volume": 3453408,
+      "volume": 3454090,
       "adjusted_close": 12.41,
-      "average_volume20": 3338532.0,
+      "average_volume20": 3338566.0,
       "volume_ratio20": 1.03,
       "atr14": 0.6733,
       "rsi14": 33.4,
@@ -441504,7 +441484,7 @@
           "low": 12.34,
           "close": 12.41,
           "adj_close": 12.41,
-          "volume": 3453408
+          "volume": 3454090
         }
       ]
     },
@@ -448405,7 +448385,7 @@
       "open": 17.77,
       "high": 18.62,
       "low": 17.48,
-      "volume": 1196416,
+      "volume": 1196417,
       "adjusted_close": 17.63,
       "average_volume20": 340118.0,
       "volume_ratio20": 3.52,
@@ -450688,7 +450668,7 @@
           "low": 17.48,
           "close": 17.63,
           "adj_close": 17.63,
-          "volume": 1196416
+          "volume": 1196417
         }
       ]
     },
@@ -452997,10 +452977,10 @@
       "open": 124.6,
       "high": 124.6,
       "low": 121.0,
-      "volume": 2697,
+      "volume": 2893,
       "adjusted_close": 121.0,
-      "average_volume20": 3140.0,
-      "volume_ratio20": 0.86,
+      "average_volume20": 3150.0,
+      "volume_ratio20": 0.92,
       "atr14": 5.5201,
       "rsi14": 39.43,
       "macd": -2.2699,
@@ -455280,7 +455260,7 @@
           "low": 121.0,
           "close": 121.0,
           "adj_close": 121.0,
-          "volume": 2697
+          "volume": 2893
         }
       ]
     },
@@ -477164,9 +477144,9 @@
       "open": 22.36,
       "high": 22.54,
       "low": 21.62,
-      "volume": 381091,
+      "volume": 381232,
       "adjusted_close": 21.68,
-      "average_volume20": 407739.0,
+      "average_volume20": 407746.0,
       "volume_ratio20": 0.93,
       "atr14": 1.1618,
       "rsi14": 26.93,
@@ -479447,7 +479427,7 @@
           "low": 21.62,
           "close": 21.68,
           "adj_close": 21.68,
-          "volume": 381091
+          "volume": 381232
         }
       ]
     },
@@ -479460,9 +479440,9 @@
       "open": 31.12,
       "high": 31.18,
       "low": 30.68,
-      "volume": 90665618,
+      "volume": 90666618,
       "adjusted_close": 30.9,
-      "average_volume20": 93726317.0,
+      "average_volume20": 93726367.0,
       "volume_ratio20": 0.97,
       "atr14": 0.8875,
       "rsi14": 50.48,
@@ -481743,7 +481723,7 @@
           "low": 30.68,
           "close": 30.9,
           "adj_close": 30.9,
-          "volume": 90665618
+          "volume": 90666618
         }
       ]
     },
@@ -481755,12 +481735,12 @@
       "change_pct": 0.0,
       "open": 13.55,
       "high": 13.55,
-      "low": 13.14,
+      "low": 12.95,
       "volume": 319668,
       "adjusted_close": 13.21,
       "average_volume20": 258613.0,
       "volume_ratio20": 1.24,
-      "atr14": 0.9614,
+      "atr14": 0.975,
       "rsi14": 42.98,
       "macd": -0.7122,
       "macd_signal": -0.6485,
@@ -481774,8 +481754,8 @@
       "bollinger_middle": 13.9255,
       "bollinger_lower": 11.8849,
       "adx14": 34.02,
-      "plus_di14": 12.11,
-      "minus_di14": 28.05,
+      "plus_di14": 11.94,
+      "minus_di14": 27.66,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -484036,7 +484016,7 @@
           "date": "2026-12-28",
           "open": 13.55,
           "high": 13.55,
-          "low": 13.14,
+          "low": 12.95,
           "close": 13.21,
           "adj_close": 13.21,
           "volume": 319668
@@ -488644,7 +488624,7 @@
       "open": 1.46,
       "high": 1.48,
       "low": 1.42,
-      "volume": 9430542,
+      "volume": 9430543,
       "adjusted_close": 1.42,
       "average_volume20": 10506865.0,
       "volume_ratio20": 0.9,
@@ -490927,7 +490907,7 @@
           "low": 1.42,
           "close": 1.42,
           "adj_close": 1.42,
-          "volume": 9430542
+          "volume": 9430543
         }
       ]
     },
@@ -490939,12 +490919,12 @@
       "change_pct": -2.39,
       "open": 5.89,
       "high": 5.93,
-      "low": 5.72,
+      "low": 5.7,
       "volume": 2010550,
       "adjusted_close": 5.72,
       "average_volume20": 6467138.0,
       "volume_ratio20": 0.31,
-      "atr14": 0.4432,
+      "atr14": 0.4446,
       "rsi14": 46.2,
       "macd": 0.0091,
       "macd_signal": 0.0421,
@@ -490957,9 +490937,9 @@
       "bollinger_upper": 7.1049,
       "bollinger_middle": 5.9265,
       "bollinger_lower": 4.7481,
-      "adx14": 22.87,
-      "plus_di14": 21.44,
-      "minus_di14": 20.54,
+      "adx14": 22.81,
+      "plus_di14": 21.38,
+      "minus_di14": 20.79,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -493220,7 +493200,7 @@
           "date": "2026-12-28",
           "open": 5.89,
           "high": 5.93,
-          "low": 5.72,
+          "low": 5.7,
           "close": 5.72,
           "adj_close": 5.72,
           "volume": 2010550
@@ -513900,9 +513880,9 @@
       "open": 2.79,
       "high": 2.81,
       "low": 2.67,
-      "volume": 8227450,
+      "volume": 8227989,
       "adjusted_close": 2.67,
-      "average_volume20": 12654338.0,
+      "average_volume20": 12654365.0,
       "volume_ratio20": 0.65,
       "atr14": 0.2043,
       "rsi14": 53.67,
@@ -516183,7 +516163,7 @@
           "low": 2.67,
           "close": 2.67,
           "adj_close": 2.67,
-          "volume": 8227450
+          "volume": 8227989
         }
       ]
     },
@@ -516195,12 +516175,12 @@
       "change_pct": -1.19,
       "open": 184.2,
       "high": 184.5,
-      "low": 177.5,
+      "low": 177.2,
       "volume": 23397,
       "adjusted_close": 182.0,
       "average_volume20": 41140.0,
       "volume_ratio20": 0.57,
-      "atr14": 8.7705,
+      "atr14": 8.792,
       "rsi14": 38.05,
       "macd": -7.379,
       "macd_signal": -7.2762,
@@ -516213,9 +516193,9 @@
       "bollinger_upper": 209.8591,
       "bollinger_middle": 191.89,
       "bollinger_lower": 173.9209,
-      "adx14": 12.33,
-      "plus_di14": 19.89,
-      "minus_di14": 27.24,
+      "adx14": 12.36,
+      "plus_di14": 19.84,
+      "minus_di14": 27.42,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -518476,7 +518456,7 @@
           "date": "2026-12-28",
           "open": 184.2,
           "high": 184.5,
-          "low": 177.5,
+          "low": 177.2,
           "close": 182.0,
           "adj_close": 182.0,
           "volume": 23397
@@ -529977,7 +529957,7 @@
           "high": 99.7,
           "low": 97.85,
           "close": 98.8,
-          "adj_close": 91.1383,
+          "adj_close": 91.1382,
           "volume": 19155230
         },
         {
@@ -530139,7 +530119,7 @@
           "high": 118.2,
           "low": 114.7,
           "close": 115.2,
-          "adj_close": 106.2665,
+          "adj_close": 106.2664,
           "volume": 20186149
         },
         {
@@ -539046,13 +539026,13 @@
       "previous_close": 4.5,
       "change_pct": 0.22,
       "open": 4.5,
-      "high": 4.62,
+      "high": 4.63,
       "low": 4.49,
       "volume": 738895,
       "adjusted_close": 4.51,
       "average_volume20": 1774406.0,
       "volume_ratio20": 0.42,
-      "atr14": 0.1242,
+      "atr14": 0.1249,
       "rsi14": 43.16,
       "macd": -0.0555,
       "macd_signal": -0.0665,
@@ -539065,9 +539045,9 @@
       "bollinger_upper": 4.6467,
       "bollinger_middle": 4.5295,
       "bollinger_lower": 4.4123,
-      "adx14": 16.56,
-      "plus_di14": 25.22,
-      "minus_di14": 19.38,
+      "adx14": 16.64,
+      "plus_di14": 25.64,
+      "minus_di14": 19.27,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -541327,7 +541307,7 @@
         {
           "date": "2026-12-28",
           "open": 4.5,
-          "high": 4.62,
+          "high": 4.63,
           "low": 4.49,
           "close": 4.51,
           "adj_close": 4.51,
@@ -554738,7 +554718,7 @@
           "high": 70.9,
           "low": 67.1,
           "close": 67.35,
-          "adj_close": 66.0921,
+          "adj_close": 66.092,
           "volume": 7364437
         },
         {
@@ -554828,7 +554808,7 @@
           "high": 67.15,
           "low": 63.0,
           "close": 64.4,
-          "adj_close": 63.1972,
+          "adj_close": 63.1971,
           "volume": 6743380
         },
         {
@@ -555161,7 +555141,7 @@
           "high": 65.3,
           "low": 60.5,
           "close": 65.3,
-          "adj_close": 64.0803,
+          "adj_close": 64.0804,
           "volume": 6833819
         },
         {
@@ -555260,7 +555240,7 @@
           "high": 68.95,
           "low": 66.05,
           "close": 67.35,
-          "adj_close": 66.0921,
+          "adj_close": 66.092,
           "volume": 2064954
         },
         {
@@ -555503,7 +555483,7 @@
           "high": 85.25,
           "low": 81.6,
           "close": 82.4,
-          "adj_close": 80.861,
+          "adj_close": 80.8609,
           "volume": 4142225
         },
         {
@@ -581147,7 +581127,7 @@
           "high": 319.25,
           "low": 312.25,
           "close": 318.75,
-          "adj_close": 317.2967,
+          "adj_close": 317.2968,
           "volume": 391349
         },
         {
@@ -581183,7 +581163,7 @@
           "high": 346.0,
           "low": 328.5,
           "close": 330.0,
-          "adj_close": 328.4954,
+          "adj_close": 328.4955,
           "volume": 624548
         },
         {
@@ -581219,7 +581199,7 @@
           "high": 354.5,
           "low": 340.25,
           "close": 354.5,
-          "adj_close": 352.8837,
+          "adj_close": 352.8838,
           "volume": 798247
         },
         {
@@ -581309,7 +581289,7 @@
           "high": 390.0,
           "low": 376.0,
           "close": 380.25,
-          "adj_close": 378.5164,
+          "adj_close": 378.5163,
           "volume": 575811
         },
         {
@@ -581381,7 +581361,7 @@
           "high": 369.5,
           "low": 359.25,
           "close": 364.0,
-          "adj_close": 362.3404,
+          "adj_close": 362.3405,
           "volume": 310574
         },
         {
@@ -581525,7 +581505,7 @@
           "high": 360.75,
           "low": 351.5,
           "close": 360.75,
-          "adj_close": 359.1052,
+          "adj_close": 359.1053,
           "volume": 283836
         },
         {
@@ -581534,7 +581514,7 @@
           "high": 373.5,
           "low": 358.5,
           "close": 370.75,
-          "adj_close": 369.0596,
+          "adj_close": 369.0597,
           "volume": 521767
         },
         {
@@ -581651,7 +581631,7 @@
           "high": 317.0,
           "low": 307.0,
           "close": 308.0,
-          "adj_close": 306.5958,
+          "adj_close": 306.5957,
           "volume": 417956
         },
         {
@@ -581813,7 +581793,7 @@
           "high": 319.5,
           "low": 308.25,
           "close": 308.5,
-          "adj_close": 307.0934,
+          "adj_close": 307.0935,
           "volume": 728698
         },
         {
@@ -583443,7 +583423,7 @@
           "high": 298.0,
           "low": 277.75,
           "close": 279.0,
-          "adj_close": 277.851,
+          "adj_close": 277.8511,
           "volume": 935315
         },
         {
@@ -583695,7 +583675,7 @@
           "high": 272.0,
           "low": 260.75,
           "close": 263.0,
-          "adj_close": 261.917,
+          "adj_close": 261.9169,
           "volume": 671115
         },
         {
@@ -583821,7 +583801,7 @@
           "high": 249.8,
           "low": 232.3,
           "close": 243.4,
-          "adj_close": 242.3977,
+          "adj_close": 242.3976,
           "volume": 806616
         },
         {
@@ -587958,10 +587938,10 @@
       "open": 3.88,
       "high": 3.88,
       "low": 3.81,
-      "volume": 4681001,
+      "volume": 4701637,
       "adjusted_close": 3.84,
-      "average_volume20": 5307300.0,
-      "volume_ratio20": 0.88,
+      "average_volume20": 5308332.0,
+      "volume_ratio20": 0.89,
       "atr14": 0.108,
       "rsi14": 50.44,
       "macd": -0.0223,
@@ -590241,7 +590221,7 @@
           "low": 3.81,
           "close": 3.84,
           "adj_close": 3.84,
-          "volume": 4681001
+          "volume": 4701637
         }
       ]
     },
@@ -597140,13 +597120,13 @@
       "previous_close": 16.33,
       "change_pct": -0.92,
       "open": 16.33,
-      "high": 16.7,
+      "high": 16.72,
       "low": 16.15,
       "volume": 1512313,
       "adjusted_close": 16.18,
       "average_volume20": 1454953.0,
       "volume_ratio20": 1.04,
-      "atr14": 0.5789,
+      "atr14": 0.5804,
       "rsi14": 41.25,
       "macd": -0.2384,
       "macd_signal": -0.2487,
@@ -597160,8 +597140,8 @@
       "bollinger_middle": 16.5584,
       "bollinger_lower": 15.9766,
       "adx14": 18.34,
-      "plus_di14": 19.29,
-      "minus_di14": 28.7,
+      "plus_di14": 19.24,
+      "minus_di14": 28.63,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -599421,7 +599401,7 @@
         {
           "date": "2026-12-28",
           "open": 16.33,
-          "high": 16.7,
+          "high": 16.72,
           "low": 16.15,
           "close": 16.18,
           "adj_close": 16.18,
@@ -608622,9 +608602,9 @@
       "open": 4.44,
       "high": 4.55,
       "low": 4.16,
-      "volume": 262305791,
+      "volume": 262307291,
       "adjusted_close": 4.27,
-      "average_volume20": 420927443.0,
+      "average_volume20": 420927518.0,
       "volume_ratio20": 0.62,
       "atr14": 0.7449,
       "rsi14": 36.85,
@@ -610905,7 +610885,7 @@
           "low": 4.16,
           "close": 4.27,
           "adj_close": 4.27,
-          "volume": 262305791
+          "volume": 262307291
         }
       ]
     },
@@ -617806,9 +617786,9 @@
       "open": 27.0,
       "high": 27.9,
       "low": 26.72,
-      "volume": 619156,
+      "volume": 620947,
       "adjusted_close": 26.72,
-      "average_volume20": 503666.0,
+      "average_volume20": 503755.0,
       "volume_ratio20": 1.23,
       "atr14": 1.3264,
       "rsi14": 31.65,
@@ -620089,7 +620069,7 @@
           "low": 26.72,
           "close": 26.72,
           "adj_close": 26.72,
-          "volume": 619156
+          "volume": 620947
         }
       ]
     },
@@ -649950,10 +649930,10 @@
       "open": 0.73,
       "high": 0.74,
       "low": 0.72,
-      "volume": 1821766,
+      "volume": 1859164,
       "adjusted_close": 0.72,
-      "average_volume20": 2233356.0,
-      "volume_ratio20": 0.82,
+      "average_volume20": 2235226.0,
+      "volume_ratio20": 0.83,
       "atr14": 0.0408,
       "rsi14": 36.71,
       "macd": -0.0316,
@@ -652233,7 +652213,7 @@
           "low": 0.72,
           "close": 0.72,
           "adj_close": 0.72,
-          "volume": 1821766
+          "volume": 1859164
         }
       ]
     },
@@ -666815,10 +666795,10 @@
       "open": 692.0,
       "high": 710.5,
       "low": 665.0,
-      "volume": 20845,
+      "volume": 22195,
       "adjusted_close": 669.0,
-      "average_volume20": 33489.0,
-      "volume_ratio20": 0.62,
+      "average_volume20": 33557.0,
+      "volume_ratio20": 0.66,
       "atr14": 35.3902,
       "rsi14": 47.32,
       "macd": -1.928,
@@ -669098,7 +669078,7 @@
           "low": 665.0,
           "close": 669.0,
           "adj_close": 669.0,
-          "volume": 20845
+          "volume": 22195
         }
       ]
     },
@@ -675993,33 +675973,33 @@
     {
       "symbol": "ISGSY",
       "name": "İŞ GİRİŞİM SERMAYESİ YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 10.29,
-      "previous_close": 10.48,
-      "change_pct": -1.81,
-      "open": 10.51,
-      "high": 10.55,
-      "low": 10.21,
-      "volume": 5075934,
-      "adjusted_close": 10.29,
-      "average_volume20": 5067949.0,
-      "volume_ratio20": 1.0,
-      "atr14": 0.458,
-      "rsi14": 44.61,
-      "macd": -0.2452,
-      "macd_signal": -0.2747,
-      "macd_histogram": 0.0295,
-      "sma20": 10.5455,
-      "sma50": 10.8602,
-      "sma200": 16.556,
-      "ema20": 10.4685,
-      "ema50": 11.2224,
-      "bollinger_upper": 11.5057,
-      "bollinger_middle": 10.5455,
-      "bollinger_lower": 9.5853,
-      "adx14": 11.66,
-      "plus_di14": 23.36,
-      "minus_di14": 21.45,
-      "date": "2026-12-28",
+      "price": 10.85,
+      "previous_close": 10.29,
+      "change_pct": 5.44,
+      "open": 10.34,
+      "high": 11.0,
+      "low": 10.31,
+      "volume": 7819372,
+      "adjusted_close": 10.85,
+      "average_volume20": 4951702.0,
+      "volume_ratio20": 1.58,
+      "atr14": 0.476,
+      "rsi14": 53.55,
+      "macd": -0.1862,
+      "macd_signal": -0.257,
+      "macd_histogram": 0.0708,
+      "sma20": 10.486,
+      "sma50": 10.84,
+      "sma200": 16.5061,
+      "ema20": 10.5048,
+      "ema50": 11.2078,
+      "bollinger_upper": 11.1616,
+      "bollinger_middle": 10.486,
+      "bollinger_lower": 9.8104,
+      "adx14": 12.12,
+      "plus_di14": 27.62,
+      "minus_di14": 19.16,
+      "date": "2026-12-29",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
       "indicator_price_type": "Düzeltilmiş kapanış",
@@ -678283,6 +678263,15 @@
           "close": 10.29,
           "adj_close": 10.29,
           "volume": 5075934
+        },
+        {
+          "date": "2026-12-29",
+          "open": 10.34,
+          "high": 11.0,
+          "low": 10.31,
+          "close": 10.85,
+          "adj_close": 10.85,
+          "volume": 7819372
         }
       ]
     },
@@ -685182,12 +685171,12 @@
       "change_pct": -4.94,
       "open": 16.93,
       "high": 17.46,
-      "low": 15.65,
+      "low": 15.57,
       "volume": 8881942,
       "adjusted_close": 15.79,
       "average_volume20": 10276161.0,
       "volume_ratio20": 0.86,
-      "atr14": 1.9915,
+      "atr14": 1.9972,
       "rsi14": 37.27,
       "macd": -1.5201,
       "macd_signal": -1.2661,
@@ -685200,9 +685189,9 @@
       "bollinger_upper": 24.1333,
       "bollinger_middle": 19.4905,
       "bollinger_lower": 14.8477,
-      "adx14": 9.7,
-      "plus_di14": 18.47,
-      "minus_di14": 23.67,
+      "adx14": 9.74,
+      "plus_di14": 18.42,
+      "minus_di14": 23.89,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -686284,7 +686273,7 @@
           "date": "2026-12-28",
           "open": 16.93,
           "high": 17.46,
-          "low": 15.65,
+          "low": 15.57,
           "close": 15.79,
           "adj_close": 15.79,
           "volume": 8881942
@@ -688596,9 +688585,9 @@
       "open": 3.15,
       "high": 3.19,
       "low": 3.08,
-      "volume": 5790991,
+      "volume": 5826044,
       "adjusted_close": 3.08,
-      "average_volume20": 9839207.0,
+      "average_volume20": 9840960.0,
       "volume_ratio20": 0.59,
       "atr14": 0.1988,
       "rsi14": 38.42,
@@ -690879,7 +690868,7 @@
           "low": 3.08,
           "close": 3.08,
           "adj_close": 3.08,
-          "volume": 5790991
+          "volume": 5826044
         }
       ]
     },
@@ -702372,9 +702361,9 @@
       "open": 35.8,
       "high": 36.98,
       "low": 35.1,
-      "volume": 7232644,
+      "volume": 7232651,
       "adjusted_close": 35.44,
-      "average_volume20": 11267668.0,
+      "average_volume20": 11267669.0,
       "volume_ratio20": 0.64,
       "atr14": 4.0429,
       "rsi14": 41.41,
@@ -703350,7 +703339,7 @@
           "low": 35.1,
           "close": 35.44,
           "adj_close": 35.44,
-          "volume": 7232644
+          "volume": 7232651
         }
       ]
     },
@@ -717138,7 +717127,7 @@
       "change_pct": 2.13,
       "open": 10.28,
       "high": 10.51,
-      "low": 9.96,
+      "low": 9.95,
       "volume": 34015406,
       "adjusted_close": 10.08,
       "average_volume20": 8583201.0,
@@ -719419,7 +719408,7 @@
           "date": "2026-12-28",
           "open": 10.28,
           "high": 10.51,
-          "low": 9.96,
+          "low": 9.95,
           "close": 10.08,
           "adj_close": 10.08,
           "volume": 34015406
@@ -721731,10 +721720,10 @@
       "open": 222.5,
       "high": 222.5,
       "low": 221.0,
-      "volume": 1642,
+      "volume": 1675,
       "adjusted_close": 221.0,
-      "average_volume20": 2370.0,
-      "volume_ratio20": 0.69,
+      "average_volume20": 2372.0,
+      "volume_ratio20": 0.71,
       "atr14": 7.0126,
       "rsi14": 42.52,
       "macd": -6.6456,
@@ -724014,7 +724003,7 @@
           "low": 221.0,
           "close": 221.0,
           "adj_close": 221.0,
-          "volume": 1642
+          "volume": 1675
         }
       ]
     },
@@ -724027,10 +724016,10 @@
       "open": 4.19,
       "high": 4.19,
       "low": 4.16,
-      "volume": 309420,
+      "volume": 310466,
       "adjusted_close": 4.16,
-      "average_volume20": 324569.0,
-      "volume_ratio20": 0.95,
+      "average_volume20": 324621.0,
+      "volume_ratio20": 0.96,
       "atr14": 0.2879,
       "rsi14": 19.71,
       "macd": -0.4724,
@@ -726310,7 +726299,7 @@
           "low": 4.16,
           "close": 4.16,
           "adj_close": 4.16,
-          "volume": 309420
+          "volume": 310466
         }
       ]
     },
@@ -726321,13 +726310,13 @@
       "previous_close": 4.33,
       "change_pct": 1.39,
       "open": 4.36,
-      "high": 4.69,
+      "high": 4.7,
       "low": 4.35,
       "volume": 4238666,
       "adjusted_close": 4.39,
       "average_volume20": 4280251.0,
       "volume_ratio20": 0.99,
-      "atr14": 0.2762,
+      "atr14": 0.2769,
       "rsi14": 39.76,
       "macd": -0.1497,
       "macd_signal": -0.1396,
@@ -726340,9 +726329,9 @@
       "bollinger_upper": 4.984,
       "bollinger_middle": 4.606,
       "bollinger_lower": 4.228,
-      "adx14": 18.56,
-      "plus_di14": 21.4,
-      "minus_di14": 20.51,
+      "adx14": 18.6,
+      "plus_di14": 21.61,
+      "minus_di14": 20.45,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -728602,7 +728591,7 @@
         {
           "date": "2026-12-28",
           "open": 4.36,
-          "high": 4.69,
+          "high": 4.7,
           "low": 4.35,
           "close": 4.39,
           "adj_close": 4.39,
@@ -730915,10 +730904,10 @@
       "open": 10.36,
       "high": 10.76,
       "low": 10.24,
-      "volume": 603857,
+      "volume": 605737,
       "adjusted_close": 10.25,
-      "average_volume20": 583784.0,
-      "volume_ratio20": 1.03,
+      "average_volume20": 583878.0,
+      "volume_ratio20": 1.04,
       "atr14": 0.4319,
       "rsi14": 50.1,
       "macd": -0.033,
@@ -733198,7 +733187,7 @@
           "low": 10.24,
           "close": 10.25,
           "adj_close": 10.25,
-          "volume": 603857
+          "volume": 605737
         }
       ]
     },
@@ -740099,9 +740088,9 @@
       "open": 8.01,
       "high": 8.07,
       "low": 7.55,
-      "volume": 8556516,
+      "volume": 8566806,
       "adjusted_close": 7.56,
-      "average_volume20": 10817137.0,
+      "average_volume20": 10817651.0,
       "volume_ratio20": 0.79,
       "atr14": 0.6075,
       "rsi14": 31.51,
@@ -742382,7 +742371,7 @@
           "low": 7.55,
           "close": 7.56,
           "adj_close": 7.56,
-          "volume": 8556516
+          "volume": 8566806
         }
       ]
     },
@@ -756171,10 +756160,10 @@
       "open": 6.3,
       "high": 6.57,
       "low": 6.16,
-      "volume": 1150171,
+      "volume": 1156112,
       "adjusted_close": 6.19,
-      "average_volume20": 1114703.0,
-      "volume_ratio20": 1.03,
+      "average_volume20": 1115000.0,
+      "volume_ratio20": 1.04,
       "atr14": 0.3533,
       "rsi14": 47.13,
       "macd": -0.0865,
@@ -758454,7 +758443,7 @@
           "low": 6.16,
           "close": 6.19,
           "adj_close": 6.19,
-          "volume": 1150171
+          "volume": 1156112
         }
       ]
     },
@@ -760763,7 +760752,7 @@
       "open": 2577.5,
       "high": 2620.0,
       "low": 2567.5,
-      "volume": 5160,
+      "volume": 5167,
       "adjusted_close": 2590.0,
       "average_volume20": 5145.0,
       "volume_ratio20": 1.0,
@@ -763046,7 +763035,7 @@
           "low": 2567.5,
           "close": 2590.0,
           "adj_close": 2590.0,
-          "volume": 5160
+          "volume": 5167
         }
       ]
     },
@@ -767651,9 +767640,9 @@
       "open": 7.44,
       "high": 7.67,
       "low": 7.4,
-      "volume": 726438,
+      "volume": 726691,
       "adjusted_close": 7.41,
-      "average_volume20": 616750.0,
+      "average_volume20": 616763.0,
       "volume_ratio20": 1.18,
       "atr14": 0.2546,
       "rsi14": 38.62,
@@ -769934,7 +769923,7 @@
           "low": 7.4,
           "close": 7.41,
           "adj_close": 7.41,
-          "volume": 726438
+          "volume": 726691
         }
       ]
     },
@@ -770803,9 +770792,9 @@
       "open": 3.65,
       "high": 3.68,
       "low": 3.58,
-      "volume": 9772336,
+      "volume": 9791255,
       "adjusted_close": 3.62,
-      "average_volume20": 13215825.0,
+      "average_volume20": 13216771.0,
       "volume_ratio20": 0.74,
       "atr14": 0.1943,
       "rsi14": 56.76,
@@ -773086,7 +773075,7 @@
           "low": 3.58,
           "close": 3.62,
           "adj_close": 3.62,
-          "volume": 9772336
+          "volume": 9791255
         }
       ]
     },
@@ -782283,9 +782272,9 @@
       "open": 1.32,
       "high": 1.33,
       "low": 1.22,
-      "volume": 21981503,
+      "volume": 21982682,
       "adjusted_close": 1.24,
-      "average_volume20": 9007737.0,
+      "average_volume20": 9007796.0,
       "volume_ratio20": 2.44,
       "atr14": 0.0746,
       "rsi14": 22.46,
@@ -784566,7 +784555,7 @@
           "low": 1.22,
           "close": 1.24,
           "adj_close": 1.24,
-          "volume": 21981503
+          "volume": 21982682
         }
       ]
     },
@@ -784579,10 +784568,10 @@
       "open": 1340.0,
       "high": 1340.0,
       "low": 1330.0,
-      "volume": 638,
+      "volume": 652,
       "adjusted_close": 1330.0,
-      "average_volume20": 366.0,
-      "volume_ratio20": 1.74,
+      "average_volume20": 367.0,
+      "volume_ratio20": 1.78,
       "atr14": 57.0694,
       "rsi14": 46.2,
       "macd": -23.0508,
@@ -786862,7 +786851,7 @@
           "low": 1330.0,
           "close": 1330.0,
           "adj_close": 1330.0,
-          "volume": 638
+          "volume": 652
         }
       ]
     },
@@ -789171,9 +789160,9 @@
       "open": 42.5,
       "high": 42.64,
       "low": 40.9,
-      "volume": 120488,
+      "volume": 120602,
       "adjusted_close": 40.9,
-      "average_volume20": 145871.0,
+      "average_volume20": 145876.0,
       "volume_ratio20": 0.83,
       "atr14": 1.9075,
       "rsi14": 34.5,
@@ -791454,7 +791443,7 @@
           "low": 40.9,
           "close": 40.9,
           "adj_close": 40.9,
-          "volume": 120488
+          "volume": 120602
         }
       ]
     },
@@ -796059,9 +796048,9 @@
       "open": 7.39,
       "high": 8.1,
       "low": 7.33,
-      "volume": 20288266,
+      "volume": 20289473,
       "adjusted_close": 7.66,
-      "average_volume20": 15479360.0,
+      "average_volume20": 15479421.0,
       "volume_ratio20": 1.31,
       "atr14": 0.8202,
       "rsi14": 29.84,
@@ -798342,7 +798331,7 @@
           "low": 7.33,
           "close": 7.66,
           "adj_close": 7.66,
-          "volume": 20288266
+          "volume": 20289473
         }
       ]
     },
@@ -800645,33 +800634,33 @@
     {
       "symbol": "KZGYO",
       "name": "KUZUGRUP GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
-      "price": 15.05,
-      "previous_close": 15.8,
-      "change_pct": -4.75,
-      "open": 15.8,
-      "high": 15.95,
-      "low": 15.03,
-      "volume": 392347,
-      "adjusted_close": 15.05,
-      "average_volume20": 579037.0,
-      "volume_ratio20": 0.68,
-      "atr14": 0.7057,
-      "rsi14": 41.36,
-      "macd": -0.0397,
-      "macd_signal": -0.017,
-      "macd_histogram": -0.0226,
-      "sma20": 15.7165,
-      "sma50": 15.885,
-      "sma200": 20.3356,
-      "ema20": 15.7553,
-      "ema50": 16.2357,
-      "bollinger_upper": 16.9094,
-      "bollinger_middle": 15.7165,
-      "bollinger_lower": 14.5236,
-      "adx14": 11.45,
-      "plus_di14": 18.56,
-      "minus_di14": 23.8,
-      "date": "2026-12-28",
+      "price": 15.27,
+      "previous_close": 15.05,
+      "change_pct": 1.46,
+      "open": 14.79,
+      "high": 15.38,
+      "low": 14.79,
+      "volume": 280323,
+      "adjusted_close": 15.27,
+      "average_volume20": 573550.0,
+      "volume_ratio20": 0.49,
+      "atr14": 0.6988,
+      "rsi14": 44.19,
+      "macd": -0.075,
+      "macd_signal": -0.0286,
+      "macd_histogram": -0.0464,
+      "sma20": 15.741,
+      "sma50": 15.843,
+      "sma200": 20.3038,
+      "ema20": 15.7091,
+      "ema50": 16.1978,
+      "bollinger_upper": 16.8714,
+      "bollinger_middle": 15.741,
+      "bollinger_lower": 14.6106,
+      "adx14": 11.91,
+      "plus_di14": 17.4,
+      "minus_di14": 24.76,
+      "date": "2026-12-29",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
       "indicator_price_type": "Düzeltilmiş kapanış",
@@ -802931,10 +802920,19 @@
           "date": "2026-12-28",
           "open": 15.8,
           "high": 15.95,
-          "low": 15.03,
+          "low": 15.01,
           "close": 15.05,
           "adj_close": 15.05,
           "volume": 392347
+        },
+        {
+          "date": "2026-12-29",
+          "open": 14.79,
+          "high": 15.38,
+          "low": 14.79,
+          "close": 15.27,
+          "adj_close": 15.27,
+          "volume": 280323
         }
       ]
     },
@@ -803609,7 +803607,7 @@
           "high": 133.5,
           "low": 125.0,
           "close": 133.5,
-          "adj_close": 132.5679,
+          "adj_close": 132.568,
           "volume": 1358711
         },
         {
@@ -803762,7 +803760,7 @@
           "high": 113.2,
           "low": 105.7,
           "close": 105.7,
-          "adj_close": 104.9621,
+          "adj_close": 104.962,
           "volume": 2242042
         },
         {
@@ -803987,7 +803985,7 @@
           "high": 110.7,
           "low": 103.7,
           "close": 103.7,
-          "adj_close": 103.0108,
+          "adj_close": 103.0107,
           "volume": 1310636
         },
         {
@@ -804014,7 +804012,7 @@
           "high": 107.7,
           "low": 103.7,
           "close": 103.7,
-          "adj_close": 103.0108,
+          "adj_close": 103.0107,
           "volume": 663940
         },
         {
@@ -804230,7 +804228,7 @@
           "high": 115.2,
           "low": 109.0,
           "close": 109.5,
-          "adj_close": 108.8096,
+          "adj_close": 108.8097,
           "volume": 12606474
         },
         {
@@ -832989,7 +832987,7 @@
           "high": 38.36,
           "low": 36.9,
           "close": 37.6,
-          "adj_close": 33.2449,
+          "adj_close": 33.245,
           "volume": 3396328
         },
         {
@@ -833268,7 +833266,7 @@
           "high": 44.1,
           "low": 41.1,
           "close": 43.66,
-          "adj_close": 38.6031,
+          "adj_close": 38.603,
           "volume": 1652688
         },
         {
@@ -836937,9 +836935,9 @@
       "open": 10.78,
       "high": 10.79,
       "low": 10.42,
-      "volume": 506846,
+      "volume": 509189,
       "adjusted_close": 10.58,
-      "average_volume20": 1420783.0,
+      "average_volume20": 1420900.0,
       "volume_ratio20": 0.36,
       "atr14": 0.5826,
       "rsi14": 39.47,
@@ -839220,7 +839218,7 @@
           "low": 10.42,
           "close": 10.58,
           "adj_close": 10.58,
-          "volume": 506846
+          "volume": 509189
         }
       ]
     },
@@ -841529,9 +841527,9 @@
       "open": 4.3,
       "high": 4.75,
       "low": 4.29,
-      "volume": 12130114,
+      "volume": 12140328,
       "adjusted_close": 4.75,
-      "average_volume20": 12094737.0,
+      "average_volume20": 12095248.0,
       "volume_ratio20": 1.0,
       "atr14": 0.5317,
       "rsi14": 51.93,
@@ -843812,7 +843810,7 @@
           "low": 4.29,
           "close": 4.75,
           "adj_close": 4.75,
-          "volume": 12130114
+          "volume": 12140328
         }
       ]
     },
@@ -846121,9 +846119,9 @@
       "open": 0.89,
       "high": 0.96,
       "low": 0.89,
-      "volume": 54113299,
+      "volume": 54113582,
       "adjusted_close": 0.9,
-      "average_volume20": 28051816.0,
+      "average_volume20": 28051830.0,
       "volume_ratio20": 1.93,
       "atr14": 0.0496,
       "rsi14": 31.3,
@@ -848404,7 +848402,7 @@
           "low": 0.89,
           "close": 0.9,
           "adj_close": 0.9,
-          "volume": 54113299
+          "volume": 54113582
         }
       ]
     },
@@ -858144,25 +858142,25 @@
       "low": 0.85,
       "volume": 0,
       "adjusted_close": 0.85,
-      "average_volume20": 455337.0,
+      "average_volume20": 433534.0,
       "volume_ratio20": 0.0,
-      "atr14": 0.0256,
+      "atr14": 0.0237,
       "rsi14": 45.16,
-      "macd": -0.0259,
-      "macd_signal": -0.0396,
-      "macd_histogram": 0.0137,
-      "sma20": 0.8265,
-      "sma50": 0.9128,
-      "sma200": 1.7912,
-      "ema20": 0.8503,
-      "ema50": 0.9615,
-      "bollinger_upper": 0.8832,
-      "bollinger_middle": 0.8265,
-      "bollinger_lower": 0.7698,
-      "adx14": 37.6,
+      "macd": -0.0231,
+      "macd_signal": -0.0363,
+      "macd_histogram": 0.0131,
+      "sma20": 0.8255,
+      "sma50": 0.9094,
+      "sma200": 1.7808,
+      "ema20": 0.8502,
+      "ema50": 0.9572,
+      "bollinger_upper": 0.8796,
+      "bollinger_middle": 0.8255,
+      "bollinger_lower": 0.7714,
+      "adx14": 36.13,
       "plus_di14": 26.07,
       "minus_di14": 36.75,
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
       "indicator_price_type": "Düzeltilmiş kapanış",
@@ -860411,6 +860409,15 @@
         },
         {
           "date": "2026-12-25",
+          "open": 0.85,
+          "high": 0.85,
+          "low": 0.85,
+          "close": 0.85,
+          "adj_close": 0.85,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-28",
           "open": 0.85,
           "high": 0.85,
           "low": 0.85,
@@ -865021,9 +865028,9 @@
       "open": 14.29,
       "high": 14.48,
       "low": 13.99,
-      "volume": 140470,
+      "volume": 141830,
       "adjusted_close": 14.34,
-      "average_volume20": 176420.0,
+      "average_volume20": 176488.0,
       "volume_ratio20": 0.8,
       "atr14": 0.7854,
       "rsi14": 50.84,
@@ -867304,7 +867311,7 @@
           "low": 13.99,
           "close": 14.34,
           "adj_close": 14.34,
-          "volume": 140470
+          "volume": 141830
         }
       ]
     },
@@ -879991,7 +879998,7 @@
           "high": 664.5,
           "low": 645.5,
           "close": 647.5,
-          "adj_close": 634.6508,
+          "adj_close": 634.6507,
           "volume": 2573649
         },
         {
@@ -880243,7 +880250,7 @@
           "high": 600.0,
           "low": 591.0,
           "close": 597.0,
-          "adj_close": 585.1528,
+          "adj_close": 585.1529,
           "volume": 1394155
         },
         {
@@ -880432,7 +880439,7 @@
           "high": 663.0,
           "low": 649.5,
           "close": 659.5,
-          "adj_close": 646.4125,
+          "adj_close": 646.4126,
           "volume": 2144171
         },
         {
@@ -880504,7 +880511,7 @@
           "high": 627.0,
           "low": 619.5,
           "close": 626.0,
-          "adj_close": 613.5773,
+          "adj_close": 613.5774,
           "volume": 1386975
         },
         {
@@ -880549,7 +880556,7 @@
           "high": 694.5,
           "low": 681.5,
           "close": 694.0,
-          "adj_close": 680.2279,
+          "adj_close": 680.228,
           "volume": 1788673
         },
         {
@@ -880576,7 +880583,7 @@
           "high": 705.5,
           "low": 678.5,
           "close": 678.5,
-          "adj_close": 665.0355,
+          "adj_close": 665.0356,
           "volume": 3395510
         },
         {
@@ -899106,7 +899113,7 @@
           "high": 37.48,
           "low": 35.9,
           "close": 35.9,
-          "adj_close": 35.0762,
+          "adj_close": 35.0761,
           "volume": 5870314
         },
         {
@@ -900379,12 +900386,12 @@
       "change_pct": 0.67,
       "open": 454.5,
       "high": 460.25,
-      "low": 447.0,
+      "low": 445.0,
       "volume": 597754,
       "adjusted_close": 451.0,
       "average_volume20": 445469.0,
       "volume_ratio20": 1.34,
-      "atr14": 13.8054,
+      "atr14": 13.9483,
       "rsi14": 58.15,
       "macd": 5.1729,
       "macd_signal": 4.744,
@@ -900398,8 +900405,8 @@
       "bollinger_middle": 437.6375,
       "bollinger_lower": 413.4848,
       "adx14": 17.18,
-      "plus_di14": 23.85,
-      "minus_di14": 13.43,
+      "plus_di14": 23.61,
+      "minus_di14": 13.29,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -902660,7 +902667,7 @@
           "date": "2026-12-28",
           "open": 454.5,
           "high": 460.25,
-          "low": 447.0,
+          "low": 445.0,
           "close": 451.0,
           "adj_close": 451.0,
           "volume": 597754
@@ -918746,13 +918753,13 @@
       "previous_close": 46.14,
       "change_pct": 9.99,
       "open": 46.18,
-      "high": 50.55,
+      "high": 50.75,
       "low": 46.18,
       "volume": 1131387,
       "adjusted_close": 50.75,
       "average_volume20": 819054.0,
       "volume_ratio20": 1.38,
-      "atr14": 3.1518,
+      "atr14": 3.1661,
       "rsi14": 56.56,
       "macd": -1.5179,
       "macd_signal": -2.9036,
@@ -918765,9 +918772,9 @@
       "bollinger_upper": 49.472,
       "bollinger_middle": 44.6815,
       "bollinger_lower": 39.891,
-      "adx14": 18.52,
-      "plus_di14": 31.34,
-      "minus_di14": 20.37,
+      "adx14": 18.57,
+      "plus_di14": 31.65,
+      "minus_di14": 20.28,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -921027,7 +921034,7 @@
         {
           "date": "2026-12-28",
           "open": 46.18,
-          "high": 50.55,
+          "high": 50.75,
           "low": 46.18,
           "close": 50.75,
           "adj_close": 50.75,
@@ -928373,12 +928380,12 @@
       "change_pct": -1.6,
       "open": 25.0,
       "high": 25.0,
-      "low": 24.3,
+      "low": 24.28,
       "volume": 3691910,
       "adjusted_close": 24.6,
       "average_volume20": 1312266.0,
       "volume_ratio20": 2.81,
-      "atr14": 1.0539,
+      "atr14": 1.0554,
       "rsi14": 22.8,
       "macd": -1.7756,
       "macd_signal": -1.5758,
@@ -928391,9 +928398,9 @@
       "bollinger_upper": 31.6537,
       "bollinger_middle": 27.9569,
       "bollinger_lower": 24.26,
-      "adx14": 46.29,
-      "plus_di14": 8.57,
-      "minus_di14": 43.65,
+      "adx14": 46.3,
+      "plus_di14": 8.56,
+      "minus_di14": 43.73,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -930654,7 +930661,7 @@
           "date": "2026-12-28",
           "open": 25.0,
           "high": 25.0,
-          "low": 24.3,
+          "low": 24.28,
           "close": 24.6,
           "adj_close": 24.6,
           "volume": 3691910
@@ -930670,9 +930677,9 @@
       "open": 5.63,
       "high": 5.63,
       "low": 5.35,
-      "volume": 905774,
+      "volume": 911138,
       "adjusted_close": 5.38,
-      "average_volume20": 1118361.0,
+      "average_volume20": 1118629.0,
       "volume_ratio20": 0.81,
       "atr14": 0.2826,
       "rsi14": 38.99,
@@ -932953,7 +932960,7 @@
           "low": 5.35,
           "close": 5.38,
           "adj_close": 5.38,
-          "volume": 905774
+          "volume": 911138
         }
       ]
     },
@@ -932966,9 +932973,9 @@
       "open": 169.0,
       "high": 170.9,
       "low": 164.5,
-      "volume": 134781,
+      "volume": 134811,
       "adjusted_close": 170.9,
-      "average_volume20": 86593.0,
+      "average_volume20": 86595.0,
       "volume_ratio20": 1.56,
       "atr14": 6.8757,
       "rsi14": 52.97,
@@ -935249,7 +935256,7 @@
           "low": 164.5,
           "close": 170.9,
           "adj_close": 170.9,
-          "volume": 134781
+          "volume": 134811
         }
       ]
     },
@@ -945990,7 +945997,7 @@
           "high": 71.0,
           "low": 67.6,
           "close": 69.7,
-          "adj_close": 68.5052,
+          "adj_close": 68.5051,
           "volume": 2032650
         },
         {
@@ -951332,13 +951339,13 @@
       "previous_close": 1.48,
       "change_pct": 0.68,
       "open": 1.48,
-      "high": 1.54,
+      "high": 1.55,
       "low": 1.41,
       "volume": 725250,
       "adjusted_close": 1.49,
       "average_volume20": 839019.0,
       "volume_ratio20": 0.86,
-      "atr14": 0.0921,
+      "atr14": 0.0928,
       "rsi14": 43.74,
       "macd": -0.0938,
       "macd_signal": -0.1024,
@@ -951351,9 +951358,9 @@
       "bollinger_upper": 1.756,
       "bollinger_middle": 1.523,
       "bollinger_lower": 1.29,
-      "adx14": 28.09,
-      "plus_di14": 23.42,
-      "minus_di14": 27.1,
+      "adx14": 27.98,
+      "plus_di14": 24.01,
+      "minus_di14": 26.9,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -953613,7 +953620,7 @@
         {
           "date": "2026-12-28",
           "open": 1.48,
-          "high": 1.54,
+          "high": 1.55,
           "low": 1.41,
           "close": 1.49,
           "adj_close": 1.49,
@@ -966253,12 +966260,12 @@
       "change_pct": -2.28,
       "open": 16.28,
       "high": 16.39,
-      "low": 15.81,
+      "low": 15.8,
       "volume": 12698754,
       "adjusted_close": 15.88,
       "average_volume20": 10431045.0,
       "volume_ratio20": 1.22,
-      "atr14": 0.5791,
+      "atr14": 0.5798,
       "rsi14": 33.36,
       "macd": -0.462,
       "macd_signal": -0.3724,
@@ -966271,9 +966278,9 @@
       "bollinger_upper": 18.397,
       "bollinger_middle": 17.0938,
       "bollinger_lower": 15.7906,
-      "adx14": 24.84,
-      "plus_di14": 16.08,
-      "minus_di14": 31.72,
+      "adx14": 24.86,
+      "plus_di14": 16.06,
+      "minus_di14": 31.8,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -968534,7 +968541,7 @@
           "date": "2026-12-28",
           "open": 16.28,
           "high": 16.39,
-          "low": 15.81,
+          "low": 15.8,
           "close": 15.88,
           "adj_close": 15.88,
           "volume": 12698754
@@ -993806,9 +993813,9 @@
       "open": 5.08,
       "high": 5.5,
       "low": 5.05,
-      "volume": 5323568,
+      "volume": 5335375,
       "adjusted_close": 5.19,
-      "average_volume20": 3550172.0,
+      "average_volume20": 3550763.0,
       "volume_ratio20": 1.5,
       "atr14": 0.3193,
       "rsi14": 45.85,
@@ -996089,7 +996096,7 @@
           "low": 5.05,
           "close": 5.19,
           "adj_close": 5.19,
-          "volume": 5323568
+          "volume": 5335375
         }
       ]
     },
@@ -996100,13 +996107,13 @@
       "previous_close": 39.96,
       "change_pct": -0.6,
       "open": 39.94,
-      "high": 40.68,
+      "high": 40.7,
       "low": 39.5,
       "volume": 138290,
       "adjusted_close": 39.72,
       "average_volume20": 141801.0,
       "volume_ratio20": 0.98,
-      "atr14": 1.9469,
+      "atr14": 1.9483,
       "rsi14": 29.19,
       "macd": -2.2713,
       "macd_signal": -2.1693,
@@ -996121,7 +996128,7 @@
       "bollinger_lower": 38.0969,
       "adx14": 51.24,
       "plus_di14": 5.92,
-      "minus_di14": 32.41,
+      "minus_di14": 32.38,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -998381,7 +998388,7 @@
         {
           "date": "2026-12-28",
           "open": 39.94,
-          "high": 40.68,
+          "high": 40.7,
           "low": 39.5,
           "close": 39.72,
           "adj_close": 39.72,
@@ -1009877,12 +1009884,12 @@
       "change_pct": -1.49,
       "open": 8.08,
       "high": 8.19,
-      "low": 7.92,
+      "low": 7.91,
       "volume": 806030,
       "adjusted_close": 7.96,
       "average_volume20": 729428.0,
       "volume_ratio20": 1.11,
-      "atr14": 0.3257,
+      "atr14": 0.3265,
       "rsi14": 39.4,
       "macd": -0.2184,
       "macd_signal": -0.1884,
@@ -1009895,9 +1009902,9 @@
       "bollinger_upper": 9.0084,
       "bollinger_middle": 8.367,
       "bollinger_lower": 7.7256,
-      "adx14": 15.41,
-      "plus_di14": 16.11,
-      "minus_di14": 23.89,
+      "adx14": 15.44,
+      "plus_di14": 16.08,
+      "minus_di14": 24.05,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -1012158,7 +1012165,7 @@
           "date": "2026-12-28",
           "open": 8.08,
           "high": 8.19,
-          "low": 7.92,
+          "low": 7.91,
           "close": 7.96,
           "adj_close": 7.96,
           "volume": 806030
@@ -1023654,9 +1023661,9 @@
       "open": 104.2,
       "high": 105.1,
       "low": 100.1,
-      "volume": 197348,
+      "volume": 197503,
       "adjusted_close": 100.6,
-      "average_volume20": 302848.0,
+      "average_volume20": 302856.0,
       "volume_ratio20": 0.65,
       "atr14": 6.0609,
       "rsi14": 40.71,
@@ -1025937,7 +1025944,7 @@
           "low": 100.1,
           "close": 100.6,
           "adj_close": 100.6,
-          "volume": 197348
+          "volume": 197503
         }
       ]
     },
@@ -1028246,9 +1028253,9 @@
       "open": 25.5,
       "high": 25.64,
       "low": 24.56,
-      "volume": 650746,
+      "volume": 652059,
       "adjusted_close": 24.88,
-      "average_volume20": 876507.0,
+      "average_volume20": 876573.0,
       "volume_ratio20": 0.74,
       "atr14": 1.4277,
       "rsi14": 34.1,
@@ -1030529,7 +1030536,7 @@
           "low": 24.56,
           "close": 24.88,
           "adj_close": 24.88,
-          "volume": 650746
+          "volume": 652059
         }
       ]
     },
@@ -1030541,12 +1030548,12 @@
       "change_pct": -1.93,
       "open": 8.37,
       "high": 8.56,
-      "low": 8.12,
+      "low": 8.11,
       "volume": 1134741,
       "adjusted_close": 8.15,
       "average_volume20": 839325.0,
       "volume_ratio20": 1.35,
-      "atr14": 0.2719,
+      "atr14": 0.2727,
       "rsi14": 45.66,
       "macd": -0.1461,
       "macd_signal": -0.2059,
@@ -1030560,8 +1030567,8 @@
       "bollinger_middle": 8.098,
       "bollinger_lower": 7.8501,
       "adx14": 24.63,
-      "plus_di14": 23.09,
-      "minus_di14": 14.87,
+      "plus_di14": 23.03,
+      "minus_di14": 14.83,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -1032822,7 +1032829,7 @@
           "date": "2026-12-28",
           "open": 8.37,
           "high": 8.56,
-          "low": 8.12,
+          "low": 8.11,
           "close": 8.15,
           "adj_close": 8.15,
           "volume": 1134741
@@ -1035133,12 +1035140,12 @@
       "change_pct": -3.55,
       "open": 1990.0,
       "high": 1990.0,
-      "low": 1867.0,
-      "volume": 7488,
+      "low": 1864.0,
+      "volume": 7522,
       "adjusted_close": 1875.0,
-      "average_volume20": 6253.0,
+      "average_volume20": 6255.0,
       "volume_ratio20": 1.2,
-      "atr14": 124.724,
+      "atr14": 124.9383,
       "rsi14": 32.59,
       "macd": -137.1633,
       "macd_signal": -131.2316,
@@ -1035151,9 +1035158,9 @@
       "bollinger_upper": 2384.0483,
       "bollinger_middle": 2127.15,
       "bollinger_lower": 1870.2517,
-      "adx14": 37.06,
-      "plus_di14": 9.27,
-      "minus_di14": 26.81,
+      "adx14": 37.07,
+      "plus_di14": 9.25,
+      "minus_di14": 26.93,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -1037414,10 +1037421,10 @@
           "date": "2026-12-28",
           "open": 1990.0,
           "high": 1990.0,
-          "low": 1867.0,
+          "low": 1864.0,
           "close": 1875.0,
           "adj_close": 1875.0,
-          "volume": 7488
+          "volume": 7522
         }
       ]
     },
@@ -1065937,7 +1065944,7 @@
       "open": 2.43,
       "high": 2.44,
       "low": 2.29,
-      "volume": 1885603,
+      "volume": 1885607,
       "adjusted_close": 2.34,
       "average_volume20": 2920219.0,
       "volume_ratio20": 0.65,
@@ -1068220,7 +1068227,7 @@
           "low": 2.29,
           "close": 2.34,
           "adj_close": 2.34,
-          "volume": 1885603
+          "volume": 1885607
         }
       ]
     },
@@ -1068233,7 +1068240,7 @@
       "open": 9.89,
       "high": 9.89,
       "low": 9.32,
-      "volume": 266109,
+      "volume": 266112,
       "adjusted_close": 9.7,
       "average_volume20": 116001.0,
       "volume_ratio20": 2.29,
@@ -1070516,7 +1070523,7 @@
           "low": 9.32,
           "close": 9.7,
           "adj_close": 9.7,
-          "volume": 266109
+          "volume": 266112
         }
       ]
     },
@@ -1072825,10 +1072832,10 @@
       "open": 10.7,
       "high": 10.74,
       "low": 10.29,
-      "volume": 699823,
+      "volume": 705150,
       "adjusted_close": 10.41,
-      "average_volume20": 1074870.0,
-      "volume_ratio20": 0.65,
+      "average_volume20": 1075137.0,
+      "volume_ratio20": 0.66,
       "atr14": 0.5275,
       "rsi14": 33.89,
       "macd": -0.604,
@@ -1075108,7 +1075115,7 @@
           "low": 10.29,
           "close": 10.41,
           "adj_close": 10.41,
-          "volume": 699823
+          "volume": 705150
         }
       ]
     },
@@ -1091192,12 +1091199,12 @@
       "change_pct": -8.64,
       "open": 5.95,
       "high": 5.95,
-      "low": 5.32,
+      "low": 5.31,
       "volume": 6330452,
       "adjusted_close": 5.39,
       "average_volume20": 5003238.0,
       "volume_ratio20": 1.27,
-      "atr14": 0.3941,
+      "atr14": 0.3948,
       "rsi14": 48.32,
       "macd": 0.2058,
       "macd_signal": 0.2556,
@@ -1091210,9 +1091217,9 @@
       "bollinger_upper": 6.3672,
       "bollinger_middle": 5.619,
       "bollinger_lower": 4.8708,
-      "adx14": 24.34,
-      "plus_di14": 24.13,
-      "minus_di14": 21.64,
+      "adx14": 24.31,
+      "plus_di14": 24.09,
+      "minus_di14": 21.78,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -1093473,7 +1093480,7 @@
           "date": "2026-12-28",
           "open": 5.95,
           "high": 5.95,
-          "low": 5.32,
+          "low": 5.31,
           "close": 5.39,
           "adj_close": 5.39,
           "volume": 6330452
@@ -1099162,10 +1099169,10 @@
       "open": 1.26,
       "high": 1.26,
       "low": 1.22,
-      "volume": 1224130923,
+      "volume": 150389099,
       "adjusted_close": 1.23,
-      "average_volume20": 625896145.0,
-      "volume_ratio20": 1.96,
+      "average_volume20": 572209053.0,
+      "volume_ratio20": 0.26,
       "atr14": 0.0539,
       "rsi14": 34.45,
       "macd": -0.066,
@@ -1101445,7 +1101452,7 @@
           "low": 1.22,
           "close": 1.23,
           "adj_close": 1.23,
-          "volume": 1224130923
+          "volume": 150389099
         }
       ]
     },
@@ -1133602,9 +1133609,9 @@
       "open": 19.2,
       "high": 19.75,
       "low": 18.7,
-      "volume": 741213,
+      "volume": 745604,
       "adjusted_close": 19.05,
-      "average_volume20": 2858348.0,
+      "average_volume20": 2858568.0,
       "volume_ratio20": 0.26,
       "atr14": 1.6021,
       "rsi14": 54.39,
@@ -1135885,7 +1135892,7 @@
           "low": 18.7,
           "close": 19.05,
           "adj_close": 19.05,
-          "volume": 741213
+          "volume": 745604
         }
       ]
     },
@@ -1140490,10 +1140497,10 @@
       "open": 2.01,
       "high": 2.09,
       "low": 2.0,
-      "volume": 21800518,
+      "volume": 22145571,
       "adjusted_close": 2.03,
-      "average_volume20": 14403053.0,
-      "volume_ratio20": 1.51,
+      "average_volume20": 14420305.0,
+      "volume_ratio20": 1.54,
       "atr14": 0.0928,
       "rsi14": 32.58,
       "macd": -0.0991,
@@ -1142773,7 +1142780,7 @@
           "low": 2.0,
           "close": 2.03,
           "adj_close": 2.03,
-          "volume": 21800518
+          "volume": 22145571
         }
       ]
     },
@@ -1150827,10 +1150834,10 @@
       "open": 6.9,
       "high": 6.91,
       "low": 6.46,
-      "volume": 3386603,
+      "volume": 3390873,
       "adjusted_close": 6.46,
-      "average_volume20": 1920277.0,
-      "volume_ratio20": 1.76,
+      "average_volume20": 1920490.0,
+      "volume_ratio20": 1.77,
       "atr14": 0.3282,
       "rsi14": 48.11,
       "macd": -0.0713,
@@ -1153110,7 +1153117,7 @@
           "low": 6.46,
           "close": 6.46,
           "adj_close": 6.46,
-          "volume": 3386603
+          "volume": 3390873
         }
       ]
     },
@@ -1160010,12 +1160017,12 @@
       "change_pct": -1.26,
       "open": 20.76,
       "high": 21.3,
-      "low": 20.32,
+      "low": 20.3,
       "volume": 1550446,
       "adjusted_close": 20.32,
       "average_volume20": 1586174.0,
       "volume_ratio20": 0.98,
-      "atr14": 1.0812,
+      "atr14": 1.0826,
       "rsi14": 44.31,
       "macd": -0.3705,
       "macd_signal": -0.4795,
@@ -1160028,9 +1160035,9 @@
       "bollinger_upper": 21.7552,
       "bollinger_middle": 20.646,
       "bollinger_lower": 19.5368,
-      "adx14": 16.09,
-      "plus_di14": 23.5,
-      "minus_di14": 17.25,
+      "adx14": 16.06,
+      "plus_di14": 23.47,
+      "minus_di14": 17.36,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -1161085,7 +1161092,7 @@
           "date": "2026-12-28",
           "open": 20.76,
           "high": 21.3,
-          "low": 20.32,
+          "low": 20.3,
           "close": 20.32,
           "adj_close": 20.32,
           "volume": 1550446
@@ -1167989,9 +1167996,9 @@
       "open": 3.71,
       "high": 3.73,
       "low": 3.59,
-      "volume": 992560,
+      "volume": 992783,
       "adjusted_close": 3.6,
-      "average_volume20": 783161.0,
+      "average_volume20": 783172.0,
       "volume_ratio20": 1.27,
       "atr14": 0.2006,
       "rsi14": 25.11,
@@ -1170272,7 +1170279,7 @@
           "low": 3.59,
           "close": 3.6,
           "adj_close": 3.6,
-          "volume": 992560
+          "volume": 992783
         }
       ]
     },
@@ -1170285,9 +1170292,9 @@
       "open": 2.52,
       "high": 2.64,
       "low": 2.45,
-      "volume": 15050921,
+      "volume": 15064585,
       "adjusted_close": 2.46,
-      "average_volume20": 21380170.0,
+      "average_volume20": 21380853.0,
       "volume_ratio20": 0.7,
       "atr14": 0.2679,
       "rsi14": 41.81,
@@ -1172136,7 +1172143,7 @@
           "low": 2.45,
           "close": 2.46,
           "adj_close": 2.46,
-          "volume": 15050921
+          "volume": 15064585
         }
       ]
     },
@@ -1204292,12 +1204299,12 @@
       "change_pct": -2.56,
       "open": 175.5,
       "high": 177.1,
-      "low": 170.2,
+      "low": 170.1,
       "volume": 1680688,
       "adjusted_close": 171.0,
       "average_volume20": 2212233.0,
       "volume_ratio20": 0.76,
-      "atr14": 8.1593,
+      "atr14": 8.1665,
       "rsi14": 38.97,
       "macd": -4.8575,
       "macd_signal": -4.1382,
@@ -1204310,9 +1204317,9 @@
       "bollinger_upper": 196.6925,
       "bollinger_middle": 183.11,
       "bollinger_lower": 169.5275,
-      "adx14": 13.63,
-      "plus_di14": 17.16,
-      "minus_di14": 28.05,
+      "adx14": 13.64,
+      "plus_di14": 17.15,
+      "minus_di14": 28.11,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -1206573,7 +1206580,7 @@
           "date": "2026-12-28",
           "open": 175.5,
           "high": 177.1,
-          "low": 170.2,
+          "low": 170.1,
           "close": 171.0,
           "adj_close": 171.0,
           "volume": 1680688
@@ -1206587,13 +1206594,13 @@
       "previous_close": 30.2,
       "change_pct": 10.0,
       "open": 30.5,
-      "high": 33.18,
+      "high": 33.22,
       "low": 30.4,
       "volume": 5027903,
       "adjusted_close": 33.22,
       "average_volume20": 4097293.0,
       "volume_ratio20": 1.23,
-      "atr14": 3.2754,
+      "atr14": 3.2783,
       "rsi14": 49.63,
       "macd": -1.6642,
       "macd_signal": -2.0656,
@@ -1206606,9 +1206613,9 @@
       "bollinger_upper": 37.5213,
       "bollinger_middle": 32.472,
       "bollinger_lower": 27.4227,
-      "adx14": 11.45,
-      "plus_di14": 25.69,
-      "minus_di14": 19.65,
+      "adx14": 11.46,
+      "plus_di14": 25.76,
+      "minus_di14": 19.63,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -1207437,7 +1207444,7 @@
         {
           "date": "2026-12-28",
           "open": 30.5,
-          "high": 33.18,
+          "high": 33.22,
           "low": 30.4,
           "close": 33.22,
           "adj_close": 33.22,
@@ -1209749,12 +1209756,12 @@
       "change_pct": -1.11,
       "open": 41.0,
       "high": 41.74,
-      "low": 40.8,
+      "low": 40.74,
       "volume": 37404,
       "adjusted_close": 40.92,
       "average_volume20": 84287.0,
       "volume_ratio20": 0.44,
-      "atr14": 1.8799,
+      "atr14": 1.8842,
       "rsi14": 36.08,
       "macd": -2.154,
       "macd_signal": -2.419,
@@ -1209768,8 +1209775,8 @@
       "bollinger_middle": 42.839,
       "bollinger_lower": 38.8409,
       "adx14": 38.72,
-      "plus_di14": 13.04,
-      "minus_di14": 25.81,
+      "plus_di14": 13.01,
+      "minus_di14": 25.75,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -1212030,7 +1212037,7 @@
           "date": "2026-12-28",
           "open": 41.0,
           "high": 41.74,
-          "low": 40.8,
+          "low": 40.74,
           "close": 40.92,
           "adj_close": 40.92,
           "volume": 37404
@@ -1230416,25 +1230423,25 @@
       "low": 65.65,
       "volume": 0,
       "adjusted_close": 65.65,
-      "average_volume20": 5750.0,
-      "volume_ratio20": 0.0,
-      "atr14": 6.2307,
+      "average_volume20": 0.0,
+      "volume_ratio20": null,
+      "atr14": 5.7857,
       "rsi14": 15.8,
-      "macd": -40.9636,
-      "macd_signal": -58.1522,
-      "macd_histogram": 17.1886,
+      "macd": -38.0283,
+      "macd_signal": -54.1274,
+      "macd_histogram": 16.0991,
       "sma20": 65.65,
-      "sma50": 120.954,
-      "sma200": 1337.371,
-      "ema20": 79.8557,
-      "ema50": 342.1493,
+      "sma50": 114.247,
+      "sma200": 1333.7968,
+      "ema20": 78.5028,
+      "ema50": 331.3062,
       "bollinger_upper": 65.65,
       "bollinger_middle": 65.65,
       "bollinger_lower": 65.65,
-      "adx14": 67.56,
+      "adx14": 67.54,
       "plus_di14": 13.87,
       "minus_di14": 70.77,
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
       "indicator_price_type": "Düzeltilmiş kapanış",
@@ -1232683,6 +1232690,15 @@
         },
         {
           "date": "2026-12-25",
+          "open": 65.65,
+          "high": 65.65,
+          "low": 65.65,
+          "close": 65.65,
+          "adj_close": 65.65,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-28",
           "open": 65.65,
           "high": 65.65,
           "low": 65.65,
@@ -1251155,7 +1251171,7 @@
           "high": 201.4,
           "low": 197.9,
           "close": 199.1,
-          "adj_close": 187.89,
+          "adj_close": 187.8899,
           "volume": 19011285
         },
         {
@@ -1251290,7 +1251306,7 @@
           "high": 244.7,
           "low": 228.3,
           "close": 242.2,
-          "adj_close": 228.5632,
+          "adj_close": 228.5633,
           "volume": 32929627
         },
         {
@@ -1251497,7 +1251513,7 @@
           "high": 235.4,
           "low": 218.5,
           "close": 224.8,
-          "adj_close": 212.1429,
+          "adj_close": 212.143,
           "volume": 50537426
         },
         {
@@ -1255660,12 +1255676,12 @@
       "change_pct": -2.49,
       "open": 21.66,
       "high": 21.66,
-      "low": 20.94,
+      "low": 20.92,
       "volume": 87663,
       "adjusted_close": 21.12,
       "average_volume20": 360162.0,
       "volume_ratio20": 0.24,
-      "atr14": 1.3392,
+      "atr14": 1.3406,
       "rsi14": 42.0,
       "macd": -0.5034,
       "macd_signal": -0.4072,
@@ -1255678,9 +1255694,9 @@
       "bollinger_upper": 24.6429,
       "bollinger_middle": 22.303,
       "bollinger_lower": 19.9631,
-      "adx14": 14.7,
-      "plus_di14": 13.83,
-      "minus_di14": 19.6,
+      "adx14": 14.72,
+      "plus_di14": 13.82,
+      "minus_di14": 19.68,
       "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
@@ -1257941,7 +1257957,7 @@
           "date": "2026-12-28",
           "open": 21.66,
           "high": 21.66,
-          "low": 20.94,
+          "low": 20.92,
           "close": 21.12,
           "adj_close": 21.12,
           "volume": 87663
@@ -1269278,33 +1269294,33 @@
     {
       "symbol": "ULUFA",
       "name": "ULUSAL FAKTORİNG A.Ş.",
-      "price": 1.56,
-      "previous_close": 1.51,
-      "change_pct": 3.31,
-      "open": 1.51,
-      "high": 1.56,
-      "low": 1.5,
-      "volume": 9759590,
-      "adjusted_close": 1.56,
-      "average_volume20": 8634544.0,
-      "volume_ratio20": 1.13,
-      "atr14": 0.0484,
-      "rsi14": 70.41,
-      "macd": 0.016,
-      "macd_signal": -0.006,
-      "macd_histogram": 0.022,
-      "sma20": 1.413,
-      "sma50": 1.4586,
-      "sma200": 1.7401,
-      "ema20": 1.4403,
-      "ema50": 1.4589,
-      "bollinger_upper": 1.5206,
-      "bollinger_middle": 1.413,
-      "bollinger_lower": 1.3054,
-      "adx14": 22.05,
-      "plus_di14": 32.81,
-      "minus_di14": 10.53,
-      "date": "2026-12-28",
+      "price": 1.54,
+      "previous_close": 1.56,
+      "change_pct": -1.28,
+      "open": 1.56,
+      "high": 1.58,
+      "low": 1.52,
+      "volume": 10350260,
+      "adjusted_close": 1.54,
+      "average_volume20": 8695031.0,
+      "volume_ratio20": 1.19,
+      "atr14": 0.0493,
+      "rsi14": 65.95,
+      "macd": 0.0216,
+      "macd_signal": -0.0005,
+      "macd_histogram": 0.0221,
+      "sma20": 1.4205,
+      "sma50": 1.4608,
+      "sma200": 1.7391,
+      "ema20": 1.4498,
+      "ema50": 1.4621,
+      "bollinger_upper": 1.5415,
+      "bollinger_middle": 1.4205,
+      "bollinger_lower": 1.2995,
+      "adx14": 24.39,
+      "plus_di14": 32.85,
+      "minus_di14": 9.62,
+      "date": "2026-12-29",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
       "indicator_price_type": "Düzeltilmiş kapanış",
@@ -1271567,7 +1271583,16 @@
           "low": 1.5,
           "close": 1.56,
           "adj_close": 1.56,
-          "volume": 9759590
+          "volume": 9823291
+        },
+        {
+          "date": "2026-12-29",
+          "open": 1.56,
+          "high": 1.58,
+          "low": 1.52,
+          "close": 1.54,
+          "adj_close": 1.54,
+          "volume": 10350260
         }
       ]
     },
@@ -1276192,7 +1276217,7 @@
       "adx14": null,
       "plus_di14": null,
       "minus_di14": null,
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "source": "Yahoo Finance",
       "price_type": "Ham kapanış",
       "indicator_price_type": "Düzeltilmiş kapanış",
@@ -1278441,6 +1278466,15 @@
         },
         {
           "date": "2026-12-25",
+          "open": 9.3,
+          "high": 9.3,
+          "low": 9.3,
+          "close": 9.3,
+          "adj_close": 9.3,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-28",
           "open": 9.3,
           "high": 9.3,
           "low": 9.3,
@@ -1289939,9 +1289973,9 @@
       "open": 39.0,
       "high": 39.82,
       "low": 38.64,
-      "volume": 45708,
+      "volume": 45736,
       "adjusted_close": 38.94,
-      "average_volume20": 102336.0,
+      "average_volume20": 102337.0,
       "volume_ratio20": 0.45,
       "atr14": 1.6153,
       "rsi14": 29.58,
@@ -1292222,7 +1292256,7 @@
           "low": 38.64,
           "close": 38.94,
           "adj_close": 38.94,
-          "volume": 45708
+          "volume": 45736
         }
       ]
     },
@@ -1299123,10 +1299157,10 @@
       "open": 482.0,
       "high": 504.5,
       "low": 471.75,
-      "volume": 46440,
+      "volume": 46597,
       "adjusted_close": 475.0,
-      "average_volume20": 48703.0,
-      "volume_ratio20": 0.95,
+      "average_volume20": 48711.0,
+      "volume_ratio20": 0.96,
       "atr14": 29.6474,
       "rsi14": 50.57,
       "macd": -2.66,
@@ -1301406,7 +1301440,7 @@
           "low": 471.75,
           "close": 475.0,
           "adj_close": 475.0,
-          "volume": 46440
+          "volume": 46597
         }
       ]
     },
@@ -1306011,9 +1306045,9 @@
       "open": 83.5,
       "high": 86.55,
       "low": 79.5,
-      "volume": 2326865,
+      "volume": 2326980,
       "adjusted_close": 79.5,
-      "average_volume20": 1616494.0,
+      "average_volume20": 1616500.0,
       "volume_ratio20": 1.44,
       "atr14": 7.4279,
       "rsi14": 53.29,
@@ -1306863,7 +1306897,7 @@
           "low": 79.5,
           "close": 79.5,
           "adj_close": 79.5,
-          "volume": 2326865
+          "volume": 2326980
         }
       ]
     },
@@ -1309172,9 +1309206,9 @@
       "open": 1.36,
       "high": 1.36,
       "low": 1.34,
-      "volume": 5702545,
+      "volume": 5706833,
       "adjusted_close": 1.34,
-      "average_volume20": 12470426.0,
+      "average_volume20": 12470640.0,
       "volume_ratio20": 0.46,
       "atr14": 0.0438,
       "rsi14": 37.36,
@@ -1311455,7 +1311489,7 @@
           "low": 1.34,
           "close": 1.34,
           "adj_close": 1.34,
-          "volume": 5702545
+          "volume": 5706833
         }
       ]
     },
